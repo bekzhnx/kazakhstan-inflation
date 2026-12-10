@@ -1,0 +1,1414 @@
+month,category,mom_pct
+2018-01,"Alcoholic beverages, tobacco",1.7
+2018-01,All goods and services,0.6
+2018-01,Clothing and footwear,0.4
+2018-01,Communication,0.0
+2018-01,Education,0.5
+2018-01,Food and non-alcoholic beverages,0.6
+2018-01,"Furnishings, household equipment and routine household maintenance",0.4
+2018-01,Health,1.0
+2018-01,"Housing, water, electricity, gas and other fuels",0.9
+2018-01,Miscellaneous goods and services,0.8
+2018-01,Recreation and culture,0.2
+2018-01,Restaurants and hotels,0.3
+2018-01,Transport,0.5
+2018-02,"Alcoholic beverages, tobacco",0.7
+2018-02,All goods and services,0.7
+2018-02,Clothing and footwear,0.2
+2018-02,Communication,-0.1
+2018-02,Education,0.6
+2018-02,Food and non-alcoholic beverages,0.8
+2018-02,"Furnishings, household equipment and routine household maintenance",0.4
+2018-02,Health,0.7
+2018-02,"Housing, water, electricity, gas and other fuels",1.2
+2018-02,Miscellaneous goods and services,0.6
+2018-02,Recreation and culture,-0.1
+2018-02,Restaurants and hotels,0.1
+2018-02,Transport,0.8
+2018-03,"Alcoholic beverages, tobacco",0.9
+2018-03,All goods and services,0.5
+2018-03,Clothing and footwear,0.4
+2018-03,Communication,0.2
+2018-03,Education,0.1
+2018-03,Food and non-alcoholic beverages,0.8
+2018-03,"Furnishings, household equipment and routine household maintenance",0.3
+2018-03,Health,0.6
+2018-03,"Housing, water, electricity, gas and other fuels",0.1
+2018-03,Miscellaneous goods and services,0.6
+2018-03,Recreation and culture,0.3
+2018-03,Restaurants and hotels,0.6
+2018-03,Transport,0.4
+2018-04,"Alcoholic beverages, tobacco",1.0
+2018-04,All goods and services,0.4
+2018-04,Clothing and footwear,0.7
+2018-04,Communication,0.2
+2018-04,Education,0.0
+2018-04,Food and non-alcoholic beverages,0.5
+2018-04,"Furnishings, household equipment and routine household maintenance",0.4
+2018-04,Health,0.6
+2018-04,"Housing, water, electricity, gas and other fuels",0.2
+2018-04,Miscellaneous goods and services,0.3
+2018-04,Recreation and culture,0.3
+2018-04,Restaurants and hotels,0.0
+2018-04,Transport,0.0
+2018-05,"Alcoholic beverages, tobacco",0.6
+2018-05,All goods and services,0.2
+2018-05,Clothing and footwear,0.8
+2018-05,Communication,0.2
+2018-05,Education,0.0
+2018-05,Food and non-alcoholic beverages,0.0
+2018-05,"Furnishings, household equipment and routine household maintenance",0.5
+2018-05,Health,0.5
+2018-05,"Housing, water, electricity, gas and other fuels",0.0
+2018-05,Miscellaneous goods and services,0.3
+2018-05,Recreation and culture,0.4
+2018-05,Restaurants and hotels,0.3
+2018-05,Transport,-0.1
+2018-06,"Alcoholic beverages, tobacco",0.4
+2018-06,All goods and services,0.2
+2018-06,Clothing and footwear,0.6
+2018-06,Communication,1.3
+2018-06,Education,0.5
+2018-06,Food and non-alcoholic beverages,-0.1
+2018-06,"Furnishings, household equipment and routine household maintenance",0.5
+2018-06,Health,0.3
+2018-06,"Housing, water, electricity, gas and other fuels",-0.1
+2018-06,Miscellaneous goods and services,0.2
+2018-06,Recreation and culture,0.7
+2018-06,Restaurants and hotels,0.1
+2018-06,Transport,0.3
+2018-07,"Alcoholic beverages, tobacco",1.8
+2018-07,All goods and services,0.1
+2018-07,Clothing and footwear,0.6
+2018-07,Communication,0.7
+2018-07,Education,0.0
+2018-07,Food and non-alcoholic beverages,-0.5
+2018-07,"Furnishings, household equipment and routine household maintenance",0.4
+2018-07,Health,0.4
+2018-07,"Housing, water, electricity, gas and other fuels",0.3
+2018-07,Miscellaneous goods and services,0.4
+2018-07,Recreation and culture,0.8
+2018-07,Restaurants and hotels,0.4
+2018-07,Transport,0.5
+2018-08,"Alcoholic beverages, tobacco",0.5
+2018-08,All goods and services,0.2
+2018-08,Clothing and footwear,0.7
+2018-08,Communication,0.2
+2018-08,Education,0.1
+2018-08,Food and non-alcoholic beverages,-0.2
+2018-08,"Furnishings, household equipment and routine household maintenance",0.4
+2018-08,Health,0.4
+2018-08,"Housing, water, electricity, gas and other fuels",0.2
+2018-08,Miscellaneous goods and services,0.4
+2018-08,Recreation and culture,0.5
+2018-08,Restaurants and hotels,0.1
+2018-08,Transport,0.3
+2018-09,"Alcoholic beverages, tobacco",0.6
+2018-09,All goods and services,0.4
+2018-09,Clothing and footwear,0.7
+2018-09,Communication,0.2
+2018-09,Education,2.4
+2018-09,Food and non-alcoholic beverages,0.0
+2018-09,"Furnishings, household equipment and routine household maintenance",0.5
+2018-09,Health,0.6
+2018-09,"Housing, water, electricity, gas and other fuels",0.7
+2018-09,Miscellaneous goods and services,0.4
+2018-09,Recreation and culture,0.7
+2018-09,Restaurants and hotels,0.6
+2018-09,Transport,0.0
+2018-10,"Alcoholic beverages, tobacco",0.4
+2018-10,All goods and services,0.4
+2018-10,Clothing and footwear,0.8
+2018-10,Communication,0.8
+2018-10,Education,0.1
+2018-10,Food and non-alcoholic beverages,0.3
+2018-10,"Furnishings, household equipment and routine household maintenance",0.7
+2018-10,Health,0.5
+2018-10,"Housing, water, electricity, gas and other fuels",-0.1
+2018-10,Miscellaneous goods and services,0.8
+2018-10,Recreation and culture,0.6
+2018-10,Restaurants and hotels,0.4
+2018-10,Transport,0.3
+2018-11,"Alcoholic beverages, tobacco",0.5
+2018-11,All goods and services,0.9
+2018-11,Clothing and footwear,0.7
+2018-11,Communication,0.2
+2018-11,Education,0.2
+2018-11,Food and non-alcoholic beverages,1.2
+2018-11,"Furnishings, household equipment and routine household maintenance",1.0
+2018-11,Health,0.9
+2018-11,"Housing, water, electricity, gas and other fuels",0.2
+2018-11,Miscellaneous goods and services,0.9
+2018-11,Recreation and culture,1.2
+2018-11,Restaurants and hotels,1.2
+2018-11,Transport,1.4
+2018-12,"Alcoholic beverages, tobacco",0.5
+2018-12,All goods and services,0.7
+2018-12,Clothing and footwear,0.9
+2018-12,Communication,0.2
+2018-12,Education,-0.1
+2018-12,Food and non-alcoholic beverages,1.3
+2018-12,"Furnishings, household equipment and routine household maintenance",0.7
+2018-12,Health,0.6
+2018-12,"Housing, water, electricity, gas and other fuels",-0.4
+2018-12,Miscellaneous goods and services,0.8
+2018-12,Recreation and culture,0.5
+2018-12,Restaurants and hotels,1.3
+2018-12,Transport,0.2
+2019-01,"Alcoholic beverages, tobacco",2.0
+2019-01,All goods and services,0.5
+2019-01,Clothing and footwear,0.5
+2019-01,Communication,0.1
+2019-01,Education,0.3
+2019-01,Food and non-alcoholic beverages,1.3
+2019-01,"Furnishings, household equipment and routine household maintenance",0.7
+2019-01,Health,0.8
+2019-01,"Housing, water, electricity, gas and other fuels",-1.0
+2019-01,Miscellaneous goods and services,0.9
+2019-01,Recreation and culture,0.4
+2019-01,Restaurants and hotels,0.7
+2019-01,Transport,-0.6
+2019-02,"Alcoholic beverages, tobacco",1.0
+2019-02,All goods and services,0.3
+2019-02,Clothing and footwear,0.6
+2019-02,Communication,0.1
+2019-02,Education,0.0
+2019-02,Food and non-alcoholic beverages,1.5
+2019-02,"Furnishings, household equipment and routine household maintenance",0.4
+2019-02,Health,0.9
+2019-02,"Housing, water, electricity, gas and other fuels",-3.3
+2019-02,Miscellaneous goods and services,0.4
+2019-02,Recreation and culture,0.8
+2019-02,Restaurants and hotels,0.4
+2019-02,Transport,-0.3
+2019-03,"Alcoholic beverages, tobacco",0.4
+2019-03,All goods and services,0.5
+2019-03,Clothing and footwear,0.5
+2019-03,Communication,0.0
+2019-03,Education,0.0
+2019-03,Food and non-alcoholic beverages,1.0
+2019-03,"Furnishings, household equipment and routine household maintenance",0.5
+2019-03,Health,0.6
+2019-03,"Housing, water, electricity, gas and other fuels",0.0
+2019-03,Miscellaneous goods and services,0.3
+2019-03,Recreation and culture,0.3
+2019-03,Restaurants and hotels,0.5
+2019-03,Transport,0.0
+2019-04,"Alcoholic beverages, tobacco",0.6
+2019-04,All goods and services,0.5
+2019-04,Clothing and footwear,0.5
+2019-04,Communication,0.1
+2019-04,Education,0.1
+2019-04,Food and non-alcoholic beverages,0.9
+2019-04,"Furnishings, household equipment and routine household maintenance",0.5
+2019-04,Health,0.7
+2019-04,"Housing, water, electricity, gas and other fuels",0.0
+2019-04,Miscellaneous goods and services,0.5
+2019-04,Recreation and culture,0.5
+2019-04,Restaurants and hotels,0.3
+2019-04,Transport,0.0
+2019-05,"Alcoholic beverages, tobacco",0.5
+2019-05,All goods and services,0.6
+2019-05,Clothing and footwear,0.5
+2019-05,Communication,0.1
+2019-05,Education,-0.1
+2019-05,Food and non-alcoholic beverages,0.9
+2019-05,"Furnishings, household equipment and routine household maintenance",0.6
+2019-05,Health,1.0
+2019-05,"Housing, water, electricity, gas and other fuels",0.1
+2019-05,Miscellaneous goods and services,0.6
+2019-05,Recreation and culture,0.7
+2019-05,Restaurants and hotels,0.7
+2019-05,Transport,0.0
+2019-06,"Alcoholic beverages, tobacco",0.5
+2019-06,All goods and services,0.2
+2019-06,Clothing and footwear,0.6
+2019-06,Communication,0.2
+2019-06,Education,0.0
+2019-06,Food and non-alcoholic beverages,0.1
+2019-06,"Furnishings, household equipment and routine household maintenance",0.5
+2019-06,Health,0.6
+2019-06,"Housing, water, electricity, gas and other fuels",-0.2
+2019-06,Miscellaneous goods and services,0.3
+2019-06,Recreation and culture,0.9
+2019-06,Restaurants and hotels,0.5
+2019-06,Transport,0.2
+2019-07,"Alcoholic beverages, tobacco",2.2
+2019-07,All goods and services,0.2
+2019-07,Clothing and footwear,0.2
+2019-07,Communication,0.0
+2019-07,Education,0.0
+2019-07,Food and non-alcoholic beverages,0.0
+2019-07,"Furnishings, household equipment and routine household maintenance",0.3
+2019-07,Health,0.3
+2019-07,"Housing, water, electricity, gas and other fuels",0.0
+2019-07,Miscellaneous goods and services,0.2
+2019-07,Recreation and culture,0.8
+2019-07,Restaurants and hotels,0.2
+2019-07,Transport,0.3
+2019-08,"Alcoholic beverages, tobacco",0.3
+2019-08,All goods and services,0.2
+2019-08,Clothing and footwear,0.6
+2019-08,Communication,0.1
+2019-08,Education,0.0
+2019-08,Food and non-alcoholic beverages,0.1
+2019-08,"Furnishings, household equipment and routine household maintenance",0.4
+2019-08,Health,0.2
+2019-08,"Housing, water, electricity, gas and other fuels",0.1
+2019-08,Miscellaneous goods and services,0.4
+2019-08,Recreation and culture,0.7
+2019-08,Restaurants and hotels,0.3
+2019-08,Transport,0.1
+2019-09,"Alcoholic beverages, tobacco",0.4
+2019-09,All goods and services,0.3
+2019-09,Clothing and footwear,0.5
+2019-09,Communication,0.1
+2019-09,Education,1.3
+2019-09,Food and non-alcoholic beverages,0.1
+2019-09,"Furnishings, household equipment and routine household maintenance",0.5
+2019-09,Health,0.4
+2019-09,"Housing, water, electricity, gas and other fuels",0.2
+2019-09,Miscellaneous goods and services,0.5
+2019-09,Recreation and culture,0.5
+2019-09,Restaurants and hotels,0.5
+2019-09,Transport,0.1
+2019-10,"Alcoholic beverages, tobacco",0.4
+2019-10,All goods and services,0.6
+2019-10,Clothing and footwear,0.7
+2019-10,Communication,0.2
+2019-10,Education,0.1
+2019-10,Food and non-alcoholic beverages,0.9
+2019-10,"Furnishings, household equipment and routine household maintenance",0.3
+2019-10,Health,0.2
+2019-10,"Housing, water, electricity, gas and other fuels",0.4
+2019-10,Miscellaneous goods and services,0.4
+2019-10,Recreation and culture,0.2
+2019-10,Restaurants and hotels,0.2
+2019-10,Transport,0.2
+2019-11,"Alcoholic beverages, tobacco",0.5
+2019-11,All goods and services,0.7
+2019-11,Clothing and footwear,0.6
+2019-11,Communication,0.1
+2019-11,Education,0.0
+2019-11,Food and non-alcoholic beverages,1.2
+2019-11,"Furnishings, household equipment and routine household maintenance",0.4
+2019-11,Health,0.3
+2019-11,"Housing, water, electricity, gas and other fuels",0.8
+2019-11,Miscellaneous goods and services,0.5
+2019-11,Recreation and culture,0.0
+2019-11,Restaurants and hotels,0.4
+2019-11,Transport,0.3
+2019-12,"Alcoholic beverages, tobacco",0.4
+2019-12,All goods and services,0.7
+2019-12,Clothing and footwear,0.8
+2019-12,Communication,0.0
+2019-12,Education,0.0
+2019-12,Food and non-alcoholic beverages,1.1
+2019-12,"Furnishings, household equipment and routine household maintenance",0.7
+2019-12,Health,0.5
+2019-12,"Housing, water, electricity, gas and other fuels",0.2
+2019-12,Miscellaneous goods and services,0.6
+2019-12,Recreation and culture,0.5
+2019-12,Restaurants and hotels,0.8
+2019-12,Transport,0.4
+2020-01,"Alcoholic beverages, tobacco",0.8
+2020-01,All goods and services,0.7
+2020-01,Clothing and footwear,0.2
+2020-01,Communication,0.3
+2020-01,Education,0.1
+2020-01,Food and non-alcoholic beverages,1.0
+2020-01,"Furnishings, household equipment and routine household maintenance",0.4
+2020-01,Health,0.4
+2020-01,"Housing, water, electricity, gas and other fuels",0.3
+2020-01,Miscellaneous goods and services,0.4
+2020-01,Recreation and culture,0.3
+2020-01,Restaurants and hotels,0.2
+2020-01,Transport,1.6
+2020-02,"Alcoholic beverages, tobacco",0.8
+2020-02,All goods and services,0.6
+2020-02,Clothing and footwear,0.2
+2020-02,Communication,0.1
+2020-02,Education,0.6
+2020-02,Food and non-alcoholic beverages,0.9
+2020-02,"Furnishings, household equipment and routine household maintenance",0.5
+2020-02,Health,0.5
+2020-02,"Housing, water, electricity, gas and other fuels",0.6
+2020-02,Miscellaneous goods and services,0.3
+2020-02,Recreation and culture,0.2
+2020-02,Restaurants and hotels,0.3
+2020-02,Transport,0.8
+2020-03,"Alcoholic beverages, tobacco",0.6
+2020-03,All goods and services,0.9
+2020-03,Clothing and footwear,0.2
+2020-03,Communication,0.8
+2020-03,Education,0.1
+2020-03,Food and non-alcoholic beverages,1.7
+2020-03,"Furnishings, household equipment and routine household maintenance",0.4
+2020-03,Health,0.4
+2020-03,"Housing, water, electricity, gas and other fuels",0.2
+2020-03,Miscellaneous goods and services,0.6
+2020-03,Recreation and culture,0.2
+2020-03,Restaurants and hotels,0.1
+2020-03,Transport,1.0
+2020-04,"Alcoholic beverages, tobacco",0.8
+2020-04,All goods and services,0.9
+2020-04,Clothing and footwear,0.1
+2020-04,Communication,0.4
+2020-04,Education,0.0
+2020-04,Food and non-alcoholic beverages,1.9
+2020-04,"Furnishings, household equipment and routine household maintenance",0.7
+2020-04,Health,1.0
+2020-04,"Housing, water, electricity, gas and other fuels",-0.1
+2020-04,Miscellaneous goods and services,0.8
+2020-04,Recreation and culture,0.0
+2020-04,Restaurants and hotels,0.0
+2020-04,Transport,-0.2
+2020-05,"Alcoholic beverages, tobacco",1.0
+2020-05,All goods and services,0.5
+2020-05,Clothing and footwear,0.4
+2020-05,Communication,0.2
+2020-05,Education,0.0
+2020-05,Food and non-alcoholic beverages,1.2
+2020-05,"Furnishings, household equipment and routine household maintenance",0.7
+2020-05,Health,1.1
+2020-05,"Housing, water, electricity, gas and other fuels",-1.2
+2020-05,Miscellaneous goods and services,0.9
+2020-05,Recreation and culture,0.1
+2020-05,Restaurants and hotels,0.1
+2020-05,Transport,0.0
+2020-06,"Alcoholic beverages, tobacco",0.7
+2020-06,All goods and services,0.4
+2020-06,Clothing and footwear,0.6
+2020-06,Communication,0.0
+2020-06,Education,0.0
+2020-06,Food and non-alcoholic beverages,0.5
+2020-06,"Furnishings, household equipment and routine household maintenance",1.1
+2020-06,Health,0.7
+2020-06,"Housing, water, electricity, gas and other fuels",0.2
+2020-06,Miscellaneous goods and services,0.6
+2020-06,Recreation and culture,0.2
+2020-06,Restaurants and hotels,1.1
+2020-06,Transport,-0.1
+2020-07,"Alcoholic beverages, tobacco",2.1
+2020-07,All goods and services,0.3
+2020-07,Clothing and footwear,0.2
+2020-07,Communication,0.1
+2020-07,Education,0.0
+2020-07,Food and non-alcoholic beverages,0.2
+2020-07,"Furnishings, household equipment and routine household maintenance",0.5
+2020-07,Health,0.3
+2020-07,"Housing, water, electricity, gas and other fuels",0.6
+2020-07,Miscellaneous goods and services,0.4
+2020-07,Recreation and culture,0.1
+2020-07,Restaurants and hotels,0.2
+2020-07,Transport,-0.1
+2020-08,"Alcoholic beverages, tobacco",1.1
+2020-08,All goods and services,0.1
+2020-08,Clothing and footwear,0.5
+2020-08,Communication,0.1
+2020-08,Education,0.0
+2020-08,Food and non-alcoholic beverages,-0.3
+2020-08,"Furnishings, household equipment and routine household maintenance",0.4
+2020-08,Health,0.9
+2020-08,"Housing, water, electricity, gas and other fuels",0.3
+2020-08,Miscellaneous goods and services,0.9
+2020-08,Recreation and culture,0.2
+2020-08,Restaurants and hotels,0.6
+2020-08,Transport,0.1
+2020-09,"Alcoholic beverages, tobacco",0.5
+2020-09,All goods and services,0.3
+2020-09,Clothing and footwear,0.5
+2020-09,Communication,0.2
+2020-09,Education,2.3
+2020-09,Food and non-alcoholic beverages,0.0
+2020-09,"Furnishings, household equipment and routine household maintenance",0.4
+2020-09,Health,0.3
+2020-09,"Housing, water, electricity, gas and other fuels",0.5
+2020-09,Miscellaneous goods and services,0.5
+2020-09,Recreation and culture,0.4
+2020-09,Restaurants and hotels,0.5
+2020-09,Transport,0.1
+2020-10,"Alcoholic beverages, tobacco",1.0
+2020-10,All goods and services,0.6
+2020-10,Clothing and footwear,0.6
+2020-10,Communication,0.1
+2020-10,Education,0.5
+2020-10,Food and non-alcoholic beverages,0.8
+2020-10,"Furnishings, household equipment and routine household maintenance",0.7
+2020-10,Health,0.5
+2020-10,"Housing, water, electricity, gas and other fuels",0.8
+2020-10,Miscellaneous goods and services,0.5
+2020-10,Recreation and culture,0.3
+2020-10,Restaurants and hotels,0.5
+2020-10,Transport,0.1
+2020-11,"Alcoholic beverages, tobacco",0.5
+2020-11,All goods and services,0.9
+2020-11,Clothing and footwear,0.7
+2020-11,Communication,0.1
+2020-11,Education,0.1
+2020-11,Food and non-alcoholic beverages,1.3
+2020-11,"Furnishings, household equipment and routine household maintenance",0.8
+2020-11,Health,0.5
+2020-11,"Housing, water, electricity, gas and other fuels",1.4
+2020-11,Miscellaneous goods and services,0.5
+2020-11,Recreation and culture,0.9
+2020-11,Restaurants and hotels,0.9
+2020-11,Transport,0.0
+2020-12,"Alcoholic beverages, tobacco",0.5
+2020-12,All goods and services,0.9
+2020-12,Clothing and footwear,0.4
+2020-12,Communication,0.1
+2020-12,Education,0.2
+2020-12,Food and non-alcoholic beverages,1.6
+2020-12,"Furnishings, household equipment and routine household maintenance",0.7
+2020-12,Health,0.5
+2020-12,"Housing, water, electricity, gas and other fuels",0.0
+2020-12,Miscellaneous goods and services,1.0
+2020-12,Recreation and culture,0.5
+2020-12,Restaurants and hotels,2.5
+2020-12,Transport,0.3
+2021-01,"Alcoholic beverages, tobacco",1.2
+2021-01,All goods and services,0.6
+2021-01,Clothing and footwear,0.3
+2021-01,Communication,0.1
+2021-01,Education,0.0
+2021-01,Food and non-alcoholic beverages,1.0
+2021-01,"Furnishings, household equipment and routine household maintenance",0.2
+2021-01,Health,0.4
+2021-01,"Housing, water, electricity, gas and other fuels",0.6
+2021-01,Miscellaneous goods and services,0.3
+2021-01,Recreation and culture,0.2
+2021-01,Restaurants and hotels,0.0
+2021-01,Transport,0.1
+2021-02,"Alcoholic beverages, tobacco",1.3
+2021-02,All goods and services,0.7
+2021-02,Clothing and footwear,0.5
+2021-02,Communication,0.3
+2021-02,Education,0.1
+2021-02,Food and non-alcoholic beverages,1.1
+2021-02,"Furnishings, household equipment and routine household maintenance",0.5
+2021-02,Health,0.5
+2021-02,"Housing, water, electricity, gas and other fuels",0.3
+2021-02,Miscellaneous goods and services,0.4
+2021-02,Recreation and culture,0.3
+2021-02,Restaurants and hotels,0.1
+2021-02,Transport,0.4
+2021-03,"Alcoholic beverages, tobacco",0.7
+2021-03,All goods and services,0.6
+2021-03,Clothing and footwear,0.3
+2021-03,Communication,0.4
+2021-03,Education,0.1
+2021-03,Food and non-alcoholic beverages,0.8
+2021-03,"Furnishings, household equipment and routine household maintenance",0.1
+2021-03,Health,0.4
+2021-03,"Housing, water, electricity, gas and other fuels",0.1
+2021-03,Miscellaneous goods and services,0.4
+2021-03,Recreation and culture,-0.1
+2021-03,Restaurants and hotels,0.1
+2021-03,Transport,1.9
+2021-04,"Alcoholic beverages, tobacco",0.5
+2021-04,All goods and services,0.9
+2021-04,Clothing and footwear,0.4
+2021-04,Communication,0.3
+2021-04,Education,0.5
+2021-04,Food and non-alcoholic beverages,1.0
+2021-04,"Furnishings, household equipment and routine household maintenance",0.6
+2021-04,Health,0.3
+2021-04,"Housing, water, electricity, gas and other fuels",0.5
+2021-04,Miscellaneous goods and services,0.7
+2021-04,Recreation and culture,0.0
+2021-04,Restaurants and hotels,1.1
+2021-04,Transport,2.1
+2021-05,"Alcoholic beverages, tobacco",0.7
+2021-05,All goods and services,0.7
+2021-05,Clothing and footwear,0.7
+2021-05,Communication,0.4
+2021-05,Education,0.1
+2021-05,Food and non-alcoholic beverages,0.8
+2021-05,"Furnishings, household equipment and routine household maintenance",0.3
+2021-05,Health,0.5
+2021-05,"Housing, water, electricity, gas and other fuels",0.6
+2021-05,Miscellaneous goods and services,0.7
+2021-05,Recreation and culture,-0.2
+2021-05,Restaurants and hotels,0.6
+2021-05,Transport,1.5
+2021-06,"Alcoholic beverages, tobacco",0.8
+2021-06,All goods and services,1.1
+2021-06,Clothing and footwear,0.7
+2021-06,Communication,0.2
+2021-06,Education,0.1
+2021-06,Food and non-alcoholic beverages,1.7
+2021-06,"Furnishings, household equipment and routine household maintenance",1.3
+2021-06,Health,0.6
+2021-06,"Housing, water, electricity, gas and other fuels",0.6
+2021-06,Miscellaneous goods and services,0.7
+2021-06,Recreation and culture,1.2
+2021-06,Restaurants and hotels,0.3
+2021-06,Transport,1.1
+2021-07,"Alcoholic beverages, tobacco",2.2
+2021-07,All goods and services,0.7
+2021-07,Clothing and footwear,0.4
+2021-07,Communication,0.1
+2021-07,Education,0.0
+2021-07,Food and non-alcoholic beverages,0.6
+2021-07,"Furnishings, household equipment and routine household maintenance",0.8
+2021-07,Health,0.3
+2021-07,"Housing, water, electricity, gas and other fuels",1.3
+2021-07,Miscellaneous goods and services,0.4
+2021-07,Recreation and culture,0.3
+2021-07,Restaurants and hotels,0.8
+2021-07,Transport,0.8
+2021-08,"Alcoholic beverages, tobacco",0.7
+2021-08,All goods and services,0.5
+2021-08,Clothing and footwear,0.8
+2021-08,Communication,0.2
+2021-08,Education,0.2
+2021-08,Food and non-alcoholic beverages,0.1
+2021-08,"Furnishings, household equipment and routine household maintenance",0.5
+2021-08,Health,0.8
+2021-08,"Housing, water, electricity, gas and other fuels",1.6
+2021-08,Miscellaneous goods and services,0.6
+2021-08,Recreation and culture,0.5
+2021-08,Restaurants and hotels,1.0
+2021-08,Transport,-0.3
+2021-09,"Alcoholic beverages, tobacco",0.3
+2021-09,All goods and services,0.4
+2021-09,Clothing and footwear,0.4
+2021-09,Communication,0.1
+2021-09,Education,6.3
+2021-09,Food and non-alcoholic beverages,0.1
+2021-09,"Furnishings, household equipment and routine household maintenance",0.8
+2021-09,Health,0.2
+2021-09,"Housing, water, electricity, gas and other fuels",0.7
+2021-09,Miscellaneous goods and services,0.3
+2021-09,Recreation and culture,0.2
+2021-09,Restaurants and hotels,0.2
+2021-09,Transport,0.0
+2021-10,"Alcoholic beverages, tobacco",0.1
+2021-10,All goods and services,0.7
+2021-10,Clothing and footwear,0.4
+2021-10,Communication,1.0
+2021-10,Education,0.4
+2021-10,Food and non-alcoholic beverages,0.7
+2021-10,"Furnishings, household equipment and routine household maintenance",0.3
+2021-10,Health,0.4
+2021-10,"Housing, water, electricity, gas and other fuels",0.8
+2021-10,Miscellaneous goods and services,0.4
+2021-10,Recreation and culture,0.5
+2021-10,Restaurants and hotels,0.9
+2021-10,Transport,1.7
+2021-11,"Alcoholic beverages, tobacco",0.7
+2021-11,All goods and services,0.7
+2021-11,Clothing and footwear,0.0
+2021-11,Communication,0.2
+2021-11,Education,0.0
+2021-11,Food and non-alcoholic beverages,0.9
+2021-11,"Furnishings, household equipment and routine household maintenance",0.1
+2021-11,Health,0.4
+2021-11,"Housing, water, electricity, gas and other fuels",1.1
+2021-11,Miscellaneous goods and services,0.1
+2021-11,Recreation and culture,0.1
+2021-11,Restaurants and hotels,0.2
+2021-11,Transport,1.8
+2021-12,"Alcoholic beverages, tobacco",0.6
+2021-12,All goods and services,0.6
+2021-12,Clothing and footwear,0.4
+2021-12,Communication,0.1
+2021-12,Education,0.0
+2021-12,Food and non-alcoholic beverages,0.6
+2021-12,"Furnishings, household equipment and routine household maintenance",0.8
+2021-12,Health,0.3
+2021-12,"Housing, water, electricity, gas and other fuels",0.6
+2021-12,Miscellaneous goods and services,0.7
+2021-12,Recreation and culture,0.9
+2021-12,Restaurants and hotels,0.4
+2021-12,Transport,1.0
+2022-01,"Alcoholic beverages, tobacco",0.8
+2022-01,All goods and services,0.7
+2022-01,Clothing and footwear,0.3
+2022-01,Communication,0.5
+2022-01,Education,0.2
+2022-01,Food and non-alcoholic beverages,1.0
+2022-01,"Furnishings, household equipment and routine household maintenance",0.6
+2022-01,Health,0.6
+2022-01,"Housing, water, electricity, gas and other fuels",0.4
+2022-01,Miscellaneous goods and services,0.6
+2022-01,Recreation and culture,1.0
+2022-01,Restaurants and hotels,0.3
+2022-01,Transport,0.3
+2022-02,"Alcoholic beverages, tobacco",0.9
+2022-02,All goods and services,0.8
+2022-02,Clothing and footwear,0.4
+2022-02,Communication,-0.4
+2022-02,Education,0.3
+2022-02,Food and non-alcoholic beverages,1.2
+2022-02,"Furnishings, household equipment and routine household maintenance",1.1
+2022-02,Health,1.3
+2022-02,"Housing, water, electricity, gas and other fuels",0.3
+2022-02,Miscellaneous goods and services,1.0
+2022-02,Recreation and culture,1.0
+2022-02,Restaurants and hotels,1.1
+2022-02,Transport,0.3
+2022-03,"Alcoholic beverages, tobacco",3.0
+2022-03,All goods and services,3.7
+2022-03,Clothing and footwear,1.6
+2022-03,Communication,1.5
+2022-03,Education,0.5
+2022-03,Food and non-alcoholic beverages,5.9
+2022-03,"Furnishings, household equipment and routine household maintenance",5.8
+2022-03,Health,2.7
+2022-03,"Housing, water, electricity, gas and other fuels",1.1
+2022-03,Miscellaneous goods and services,4.0
+2022-03,Recreation and culture,2.0
+2022-03,Restaurants and hotels,3.9
+2022-03,Transport,0.8
+2022-04,"Alcoholic beverages, tobacco",1.9
+2022-04,All goods and services,2.0
+2022-04,Clothing and footwear,1.7
+2022-04,Communication,-1.2
+2022-04,Education,1.0
+2022-04,Food and non-alcoholic beverages,3.2
+2022-04,"Furnishings, household equipment and routine household maintenance",0.4
+2022-04,Health,1.9
+2022-04,"Housing, water, electricity, gas and other fuels",0.9
+2022-04,Miscellaneous goods and services,3.4
+2022-04,Recreation and culture,-1.6
+2022-04,Restaurants and hotels,3.4
+2022-04,Transport,0.4
+2022-05,"Alcoholic beverages, tobacco",2.3
+2022-05,All goods and services,1.4
+2022-05,Clothing and footwear,1.5
+2022-05,Communication,-0.6
+2022-05,Education,1.0
+2022-05,Food and non-alcoholic beverages,1.7
+2022-05,"Furnishings, household equipment and routine household maintenance",1.7
+2022-05,Health,1.6
+2022-05,"Housing, water, electricity, gas and other fuels",0.6
+2022-05,Miscellaneous goods and services,2.6
+2022-05,Recreation and culture,0.5
+2022-05,Restaurants and hotels,1.2
+2022-05,Transport,0.4
+2022-06,"Alcoholic beverages, tobacco",1.7
+2022-06,All goods and services,1.6
+2022-06,Clothing and footwear,1.4
+2022-06,Communication,0.7
+2022-06,Education,0.1
+2022-06,Food and non-alcoholic beverages,1.9
+2022-06,"Furnishings, household equipment and routine household maintenance",3.6
+2022-06,Health,1.8
+2022-06,"Housing, water, electricity, gas and other fuels",0.4
+2022-06,Miscellaneous goods and services,2.7
+2022-06,Recreation and culture,2.3
+2022-06,Restaurants and hotels,1.5
+2022-06,Transport,0.5
+2022-07,"Alcoholic beverages, tobacco",1.4
+2022-07,All goods and services,1.1
+2022-07,Clothing and footwear,1.1
+2022-07,Communication,0.5
+2022-07,Education,1.1
+2022-07,Food and non-alcoholic beverages,1.0
+2022-07,"Furnishings, household equipment and routine household maintenance",2.3
+2022-07,Health,0.7
+2022-07,"Housing, water, electricity, gas and other fuels",0.7
+2022-07,Miscellaneous goods and services,2.0
+2022-07,Recreation and culture,1.7
+2022-07,Restaurants and hotels,1.5
+2022-07,Transport,0.9
+2022-08,"Alcoholic beverages, tobacco",1.4
+2022-08,All goods and services,1.4
+2022-08,Clothing and footwear,1.9
+2022-08,Communication,1.2
+2022-08,Education,0.7
+2022-08,Food and non-alcoholic beverages,1.0
+2022-08,"Furnishings, household equipment and routine household maintenance",1.6
+2022-08,Health,1.1
+2022-08,"Housing, water, electricity, gas and other fuels",2.7
+2022-08,Miscellaneous goods and services,1.7
+2022-08,Recreation and culture,3.8
+2022-08,Restaurants and hotels,2.4
+2022-08,Transport,0.0
+2022-09,"Alcoholic beverages, tobacco",1.4
+2022-09,All goods and services,1.8
+2022-09,Clothing and footwear,1.9
+2022-09,Communication,0.2
+2022-09,Education,7.9
+2022-09,Food and non-alcoholic beverages,1.2
+2022-09,"Furnishings, household equipment and routine household maintenance",3.3
+2022-09,Health,1.0
+2022-09,"Housing, water, electricity, gas and other fuels",4.2
+2022-09,Miscellaneous goods and services,1.4
+2022-09,Recreation and culture,1.9
+2022-09,Restaurants and hotels,0.7
+2022-09,Transport,0.1
+2022-10,"Alcoholic beverages, tobacco",1.1
+2022-10,All goods and services,1.6
+2022-10,Clothing and footwear,2.1
+2022-10,Communication,0.2
+2022-10,Education,0.5
+2022-10,Food and non-alcoholic beverages,1.4
+2022-10,"Furnishings, household equipment and routine household maintenance",2.5
+2022-10,Health,1.2
+2022-10,"Housing, water, electricity, gas and other fuels",2.5
+2022-10,Miscellaneous goods and services,1.6
+2022-10,Recreation and culture,1.9
+2022-10,Restaurants and hotels,2.2
+2022-10,Transport,0.3
+2022-11,"Alcoholic beverages, tobacco",0.8
+2022-11,All goods and services,1.4
+2022-11,Clothing and footwear,1.6
+2022-11,Communication,0.3
+2022-11,Education,0.4
+2022-11,Food and non-alcoholic beverages,1.8
+2022-11,"Furnishings, household equipment and routine household maintenance",1.4
+2022-11,Health,1.2
+2022-11,"Housing, water, electricity, gas and other fuels",0.6
+2022-11,Miscellaneous goods and services,2.1
+2022-11,Recreation and culture,0.5
+2022-11,Restaurants and hotels,2.7
+2022-11,Transport,1.5
+2022-12,"Alcoholic beverages, tobacco",1.3
+2022-12,All goods and services,1.2
+2022-12,Clothing and footwear,0.9
+2022-12,Communication,0.4
+2022-12,Education,0.1
+2022-12,Food and non-alcoholic beverages,1.6
+2022-12,"Furnishings, household equipment and routine household maintenance",2.6
+2022-12,Health,0.8
+2022-12,"Housing, water, electricity, gas and other fuels",0.3
+2022-12,Miscellaneous goods and services,1.8
+2022-12,Recreation and culture,1.4
+2022-12,Restaurants and hotels,1.8
+2022-12,Transport,0.5
+2023-01,"Alcoholic beverages, tobacco",2.0
+2023-01,All goods and services,1.1
+2023-01,Clothing and footwear,0.8
+2023-01,Communication,0.2
+2023-01,Education,0.3
+2023-01,Food and non-alcoholic beverages,1.4
+2023-01,"Furnishings, household equipment and routine household maintenance",1.1
+2023-01,Health,1.6
+2023-01,"Housing, water, electricity, gas and other fuels",0.6
+2023-01,Miscellaneous goods and services,1.2
+2023-01,Recreation and culture,0.9
+2023-01,Restaurants and hotels,0.2
+2023-01,Transport,0.8
+2023-02,"Alcoholic beverages, tobacco",1.3
+2023-02,All goods and services,1.3
+2023-02,Clothing and footwear,0.8
+2023-02,Communication,0.2
+2023-02,Education,1.2
+2023-02,Food and non-alcoholic beverages,1.5
+2023-02,"Furnishings, household equipment and routine household maintenance",1.3
+2023-02,Health,1.7
+2023-02,"Housing, water, electricity, gas and other fuels",1.5
+2023-02,Miscellaneous goods and services,1.4
+2023-02,Recreation and culture,-0.5
+2023-02,Restaurants and hotels,0.7
+2023-02,Transport,0.5
+2023-03,"Alcoholic beverages, tobacco",0.9
+2023-03,All goods and services,0.9
+2023-03,Clothing and footwear,0.9
+2023-03,Communication,0.0
+2023-03,Education,0.3
+2023-03,Food and non-alcoholic beverages,1.1
+2023-03,"Furnishings, household equipment and routine household maintenance",1.0
+2023-03,Health,1.7
+2023-03,"Housing, water, electricity, gas and other fuels",0.4
+2023-03,Miscellaneous goods and services,1.4
+2023-03,Recreation and culture,0.9
+2023-03,Restaurants and hotels,0.3
+2023-03,Transport,0.4
+2023-04,"Alcoholic beverages, tobacco",1.9
+2023-04,All goods and services,0.9
+2023-04,Clothing and footwear,0.7
+2023-04,Communication,-1.4
+2023-04,Education,0.2
+2023-04,Food and non-alcoholic beverages,0.9
+2023-04,"Furnishings, household equipment and routine household maintenance",0.8
+2023-04,Health,1.3
+2023-04,"Housing, water, electricity, gas and other fuels",0.0
+2023-04,Miscellaneous goods and services,1.1
+2023-04,Recreation and culture,-0.3
+2023-04,Restaurants and hotels,0.7
+2023-04,Transport,4.2
+2023-05,"Alcoholic beverages, tobacco",1.4
+2023-05,All goods and services,0.6
+2023-05,Clothing and footwear,1.3
+2023-05,Communication,-1.3
+2023-05,Education,0.5
+2023-05,Food and non-alcoholic beverages,0.5
+2023-05,"Furnishings, household equipment and routine household maintenance",0.5
+2023-05,Health,1.8
+2023-05,"Housing, water, electricity, gas and other fuels",0.2
+2023-05,Miscellaneous goods and services,0.7
+2023-05,Recreation and culture,0.1
+2023-05,Restaurants and hotels,0.8
+2023-05,Transport,0.9
+2023-06,"Alcoholic beverages, tobacco",1.3
+2023-06,All goods and services,0.5
+2023-06,Clothing and footwear,0.7
+2023-06,Communication,0.9
+2023-06,Education,0.0
+2023-06,Food and non-alcoholic beverages,0.1
+2023-06,"Furnishings, household equipment and routine household maintenance",0.8
+2023-06,Health,1.9
+2023-06,"Housing, water, electricity, gas and other fuels",0.2
+2023-06,Miscellaneous goods and services,0.8
+2023-06,Recreation and culture,0.9
+2023-06,Restaurants and hotels,1.4
+2023-06,Transport,0.1
+2023-07,"Alcoholic beverages, tobacco",1.7
+2023-07,All goods and services,0.6
+2023-07,Clothing and footwear,0.7
+2023-07,Communication,0.7
+2023-07,Education,0.2
+2023-07,Food and non-alcoholic beverages,0.0
+2023-07,"Furnishings, household equipment and routine household maintenance",0.7
+2023-07,Health,1.0
+2023-07,"Housing, water, electricity, gas and other fuels",1.0
+2023-07,Miscellaneous goods and services,1.0
+2023-07,Recreation and culture,3.6
+2023-07,Restaurants and hotels,0.5
+2023-07,Transport,0.5
+2023-08,"Alcoholic beverages, tobacco",0.7
+2023-08,All goods and services,0.7
+2023-08,Clothing and footwear,1.0
+2023-08,Communication,1.1
+2023-08,Education,0.0
+2023-08,Food and non-alcoholic beverages,0.0
+2023-08,"Furnishings, household equipment and routine household maintenance",0.3
+2023-08,Health,0.2
+2023-08,"Housing, water, electricity, gas and other fuels",3.0
+2023-08,Miscellaneous goods and services,0.5
+2023-08,Recreation and culture,-1.4
+2023-08,Restaurants and hotels,0.4
+2023-08,Transport,1.1
+2023-09,"Alcoholic beverages, tobacco",0.4
+2023-09,All goods and services,0.6
+2023-09,Clothing and footwear,1.2
+2023-09,Communication,-0.2
+2023-09,Education,6.1
+2023-09,Food and non-alcoholic beverages,0.3
+2023-09,"Furnishings, household equipment and routine household maintenance",-0.3
+2023-09,Health,0.5
+2023-09,"Housing, water, electricity, gas and other fuels",1.0
+2023-09,Miscellaneous goods and services,0.5
+2023-09,Recreation and culture,0.6
+2023-09,Restaurants and hotels,0.2
+2023-09,Transport,0.2
+2023-10,"Alcoholic beverages, tobacco",1.6
+2023-10,All goods and services,0.7
+2023-10,Clothing and footwear,1.0
+2023-10,Communication,0.2
+2023-10,Education,0.4
+2023-10,Food and non-alcoholic beverages,0.5
+2023-10,"Furnishings, household equipment and routine household maintenance",-0.1
+2023-10,Health,0.6
+2023-10,"Housing, water, electricity, gas and other fuels",1.2
+2023-10,Miscellaneous goods and services,1.0
+2023-10,Recreation and culture,2.4
+2023-10,Restaurants and hotels,1.0
+2023-10,Transport,0.5
+2023-11,"Alcoholic beverages, tobacco",0.6
+2023-11,All goods and services,1.0
+2023-11,Clothing and footwear,1.1
+2023-11,Communication,-0.3
+2023-11,Education,0.0
+2023-11,Food and non-alcoholic beverages,0.7
+2023-11,"Furnishings, household equipment and routine household maintenance",-0.2
+2023-11,Health,0.5
+2023-11,"Housing, water, electricity, gas and other fuels",3.2
+2023-11,Miscellaneous goods and services,0.4
+2023-11,Recreation and culture,0.9
+2023-11,Restaurants and hotels,0.3
+2023-11,Transport,0.7
+2023-12,"Alcoholic beverages, tobacco",0.7
+2023-12,All goods and services,0.8
+2023-12,Clothing and footwear,0.6
+2023-12,Communication,0.1
+2023-12,Education,0.0
+2023-12,Food and non-alcoholic beverages,0.9
+2023-12,"Furnishings, household equipment and routine household maintenance",1.0
+2023-12,Health,0.9
+2023-12,"Housing, water, electricity, gas and other fuels",0.8
+2023-12,Miscellaneous goods and services,1.3
+2023-12,Recreation and culture,1.0
+2023-12,Restaurants and hotels,1.2
+2023-12,Transport,-0.3
+2024-01,"Alcoholic beverages, tobacco",1.5
+2024-01,All goods and services,0.8
+2024-01,Clothing and footwear,0.6
+2024-01,Communication,-0.6
+2024-01,Education,1.0
+2024-01,Food and non-alcoholic beverages,1.1
+2024-01,"Furnishings, household equipment and routine household maintenance",0.2
+2024-01,Health,1.1
+2024-01,"Housing, water, electricity, gas and other fuels",0.6
+2024-01,Miscellaneous goods and services,1.0
+2024-01,Recreation and culture,0.4
+2024-01,Restaurants and hotels,0.2
+2024-01,Transport,0.9
+2024-02,"Alcoholic beverages, tobacco",0.8
+2024-02,All goods and services,1.1
+2024-02,Clothing and footwear,0.7
+2024-02,Communication,2.2
+2024-02,Education,0.1
+2024-02,Food and non-alcoholic beverages,0.8
+2024-02,"Furnishings, household equipment and routine household maintenance",0.8
+2024-02,Health,1.3
+2024-02,"Housing, water, electricity, gas and other fuels",2.0
+2024-02,Miscellaneous goods and services,1.0
+2024-02,Recreation and culture,1.6
+2024-02,Restaurants and hotels,1.2
+2024-02,Transport,0.6
+2024-03,"Alcoholic beverages, tobacco",0.7
+2024-03,All goods and services,0.7
+2024-03,Clothing and footwear,0.8
+2024-03,Communication,0.2
+2024-03,Education,0.1
+2024-03,Food and non-alcoholic beverages,0.6
+2024-03,"Furnishings, household equipment and routine household maintenance",1.0
+2024-03,Health,0.4
+2024-03,"Housing, water, electricity, gas and other fuels",1.7
+2024-03,Miscellaneous goods and services,0.5
+2024-03,Recreation and culture,-0.3
+2024-03,Restaurants and hotels,1.2
+2024-03,Transport,0.0
+2024-04,"Alcoholic beverages, tobacco",1.2
+2024-04,All goods and services,0.6
+2024-04,Clothing and footwear,0.9
+2024-04,Communication,0.1
+2024-04,Education,0.0
+2024-04,Food and non-alcoholic beverages,0.3
+2024-04,"Furnishings, household equipment and routine household maintenance",-0.1
+2024-04,Health,0.9
+2024-04,"Housing, water, electricity, gas and other fuels",0.7
+2024-04,Miscellaneous goods and services,1.0
+2024-04,Recreation and culture,5.7
+2024-04,Restaurants and hotels,0.6
+2024-04,Transport,-0.1
+2024-05,"Alcoholic beverages, tobacco",1.1
+2024-05,All goods and services,0.4
+2024-05,Clothing and footwear,0.9
+2024-05,Communication,-0.2
+2024-05,Education,0.1
+2024-05,Food and non-alcoholic beverages,-0.2
+2024-05,"Furnishings, household equipment and routine household maintenance",0.4
+2024-05,Health,1.5
+2024-05,"Housing, water, electricity, gas and other fuels",0.9
+2024-05,Miscellaneous goods and services,0.8
+2024-05,Recreation and culture,1.1
+2024-05,Restaurants and hotels,1.3
+2024-05,Transport,0.3
+2024-06,"Alcoholic beverages, tobacco",0.7
+2024-06,All goods and services,0.4
+2024-06,Clothing and footwear,0.9
+2024-06,Communication,0.3
+2024-06,Education,0.1
+2024-06,Food and non-alcoholic beverages,0.0
+2024-06,"Furnishings, household equipment and routine household maintenance",0.3
+2024-06,Health,0.8
+2024-06,"Housing, water, electricity, gas and other fuels",0.2
+2024-06,Miscellaneous goods and services,0.7
+2024-06,Recreation and culture,2.2
+2024-06,Restaurants and hotels,1.0
+2024-06,Transport,0.4
+2024-07,"Alcoholic beverages, tobacco",2.3
+2024-07,All goods and services,0.7
+2024-07,Clothing and footwear,0.8
+2024-07,Communication,7.6
+2024-07,Education,0.1
+2024-07,Food and non-alcoholic beverages,0.1
+2024-07,"Furnishings, household equipment and routine household maintenance",0.2
+2024-07,Health,0.8
+2024-07,"Housing, water, electricity, gas and other fuels",0.8
+2024-07,Miscellaneous goods and services,0.7
+2024-07,Recreation and culture,1.6
+2024-07,Restaurants and hotels,1.1
+2024-07,Transport,0.5
+2024-08,"Alcoholic beverages, tobacco",0.7
+2024-08,All goods and services,0.6
+2024-08,Clothing and footwear,0.8
+2024-08,Communication,2.3
+2024-08,Education,0.3
+2024-08,Food and non-alcoholic beverages,0.0
+2024-08,"Furnishings, household equipment and routine household maintenance",0.6
+2024-08,Health,0.2
+2024-08,"Housing, water, electricity, gas and other fuels",1.2
+2024-08,Miscellaneous goods and services,0.5
+2024-08,Recreation and culture,2.3
+2024-08,Restaurants and hotels,-0.1
+2024-08,Transport,1.3
+2024-09,"Alcoholic beverages, tobacco",0.5
+2024-09,All goods and services,0.4
+2024-09,Clothing and footwear,0.9
+2024-09,Communication,0.2
+2024-09,Education,6.3
+2024-09,Food and non-alcoholic beverages,-0.1
+2024-09,"Furnishings, household equipment and routine household maintenance",0.3
+2024-09,Health,0.2
+2024-09,"Housing, water, electricity, gas and other fuels",1.3
+2024-09,Miscellaneous goods and services,0.3
+2024-09,Recreation and culture,-1.7
+2024-09,Restaurants and hotels,0.1
+2024-09,Transport,0.3
+2024-10,"Alcoholic beverages, tobacco",0.6
+2024-10,All goods and services,0.9
+2024-10,Clothing and footwear,0.9
+2024-10,Communication,2.8
+2024-10,Education,0.1
+2024-10,Food and non-alcoholic beverages,0.3
+2024-10,"Furnishings, household equipment and routine household maintenance",0.5
+2024-10,Health,0.6
+2024-10,"Housing, water, electricity, gas and other fuels",1.8
+2024-10,Miscellaneous goods and services,0.6
+2024-10,Recreation and culture,2.9
+2024-10,Restaurants and hotels,0.5
+2024-10,Transport,1.1
+2024-11,"Alcoholic beverages, tobacco",0.6
+2024-11,All goods and services,0.9
+2024-11,Clothing and footwear,0.9
+2024-11,Communication,0.4
+2024-11,Education,0.0
+2024-11,Food and non-alcoholic beverages,1.2
+2024-11,"Furnishings, household equipment and routine household maintenance",0.1
+2024-11,Health,1.0
+2024-11,"Housing, water, electricity, gas and other fuels",1.1
+2024-11,Miscellaneous goods and services,1.0
+2024-11,Recreation and culture,0.6
+2024-11,Restaurants and hotels,0.9
+2024-11,Transport,0.4
+2024-12,"Alcoholic beverages, tobacco",0.7
+2024-12,All goods and services,0.9
+2024-12,Clothing and footwear,0.7
+2024-12,Communication,0.6
+2024-12,Education,0.0
+2024-12,Food and non-alcoholic beverages,1.1
+2024-12,"Furnishings, household equipment and routine household maintenance",0.4
+2024-12,Health,0.8
+2024-12,"Housing, water, electricity, gas and other fuels",1.1
+2024-12,Miscellaneous goods and services,1.0
+2024-12,Recreation and culture,1.6
+2024-12,Restaurants and hotels,2.0
+2024-12,Transport,0.3
+2025-01,"Alcoholic beverages, tobacco",1.3
+2025-01,All goods and services,1.1
+2025-01,Clothing and footwear,0.7
+2025-01,Communication,0.0
+2025-01,Education,0.1
+2025-01,Food and non-alcoholic beverages,1.4
+2025-01,"Furnishings, household equipment and routine household maintenance",0.6
+2025-01,Health,1.8
+2025-01,"Housing, water, electricity, gas and other fuels",1.4
+2025-01,Miscellaneous goods and services,0.6
+2025-01,Recreation and culture,0.4
+2025-01,Restaurants and hotels,0.6
+2025-01,Transport,0.5
+2025-02,"Alcoholic beverages, tobacco",1.9
+2025-02,All goods and services,1.5
+2025-02,Clothing and footwear,1.0
+2025-02,Communication,0.5
+2025-02,Education,0.3
+2025-02,Food and non-alcoholic beverages,1.5
+2025-02,"Furnishings, household equipment and routine household maintenance",0.7
+2025-02,Health,1.9
+2025-02,"Housing, water, electricity, gas and other fuels",3.0
+2025-02,Miscellaneous goods and services,1.1
+2025-02,Recreation and culture,2.7
+2025-02,Restaurants and hotels,1.1
+2025-02,Transport,0.7
+2025-03,"Alcoholic beverages, tobacco",0.7
+2025-03,All goods and services,1.3
+2025-03,Clothing and footwear,0.8
+2025-03,Communication,0.0
+2025-03,Education,0.3
+2025-03,Food and non-alcoholic beverages,1.6
+2025-03,"Furnishings, household equipment and routine household maintenance",0.8
+2025-03,Health,1.7
+2025-03,"Housing, water, electricity, gas and other fuels",1.4
+2025-03,Miscellaneous goods and services,0.9
+2025-03,Recreation and culture,1.6
+2025-03,Restaurants and hotels,1.6
+2025-03,Transport,0.5
+2025-04,"Alcoholic beverages, tobacco",0.9
+2025-04,All goods and services,1.2
+2025-04,Clothing and footwear,1.0
+2025-04,Communication,1.9
+2025-04,Education,0.1
+2025-04,Food and non-alcoholic beverages,1.1
+2025-04,"Furnishings, household equipment and routine household maintenance",0.3
+2025-04,Health,2.6
+2025-04,"Housing, water, electricity, gas and other fuels",0.6
+2025-04,Miscellaneous goods and services,2.3
+2025-04,Recreation and culture,0.5
+2025-04,Restaurants and hotels,1.9
+2025-04,Transport,0.5
+2025-05,"Alcoholic beverages, tobacco",0.4
+2025-05,All goods and services,0.9
+2025-05,Clothing and footwear,0.8
+2025-05,Communication,0.0
+2025-05,Education,0.3
+2025-05,Food and non-alcoholic beverages,0.9
+2025-05,"Furnishings, household equipment and routine household maintenance",0.4
+2025-05,Health,2.1
+2025-05,"Housing, water, electricity, gas and other fuels",0.8
+2025-05,Miscellaneous goods and services,0.9
+2025-05,Recreation and culture,1.3
+2025-05,Restaurants and hotels,1.1
+2025-05,Transport,0.6
+2025-06,"Alcoholic beverages, tobacco",0.4
+2025-06,All goods and services,0.8
+2025-06,Clothing and footwear,0.7
+2025-06,Communication,-0.5
+2025-06,Education,0.2
+2025-06,Food and non-alcoholic beverages,0.9
+2025-06,"Furnishings, household equipment and routine household maintenance",1.0
+2025-06,Health,1.2
+2025-06,"Housing, water, electricity, gas and other fuels",0.6
+2025-06,Miscellaneous goods and services,0.8
+2025-06,Recreation and culture,1.2
+2025-06,Restaurants and hotels,1.6
+2025-06,Transport,1.5
+2025-07,"Alcoholic beverages, tobacco",1.3
+2025-07,All goods and services,0.7
+2025-07,Clothing and footwear,0.6
+2025-07,Communication,1.4
+2025-07,Education,0.3
+2025-07,Food and non-alcoholic beverages,0.7
+2025-07,"Furnishings, household equipment and routine household maintenance",0.3
+2025-07,Health,0.5
+2025-07,"Housing, water, electricity, gas and other fuels",0.5
+2025-07,Miscellaneous goods and services,0.5
+2025-07,Recreation and culture,1.5
+2025-07,Restaurants and hotels,0.4
+2025-07,Transport,0.9
+2025-08,"Alcoholic beverages, tobacco",1.0
+2025-08,All goods and services,1.0
+2025-08,Clothing and footwear,1.0
+2025-08,Communication,-0.2
+2025-08,Education,0.0
+2025-08,Food and non-alcoholic beverages,0.5
+2025-08,"Furnishings, household equipment and routine household maintenance",0.2
+2025-08,Health,0.9
+2025-08,"Housing, water, electricity, gas and other fuels",2.9
+2025-08,Miscellaneous goods and services,0.9
+2025-08,Recreation and culture,0.2
+2025-08,Restaurants and hotels,0.6
+2025-08,Transport,1.7
+2025-09,"Alcoholic beverages, tobacco",1.1
+2025-09,All goods and services,1.1
+2025-09,Clothing and footwear,1.1
+2025-09,Communication,0.1
+2025-09,Education,6.1
+2025-09,Food and non-alcoholic beverages,0.8
+2025-09,"Furnishings, household equipment and routine household maintenance",1.0
+2025-09,Health,0.7
+2025-09,"Housing, water, electricity, gas and other fuels",1.1
+2025-09,Miscellaneous goods and services,0.9
+2025-09,Recreation and culture,1.2
+2025-09,Restaurants and hotels,0.9
+2025-09,Transport,2.2
+2025-10,"Alcoholic beverages, tobacco",0.6
+2025-10,All goods and services,0.5
+2025-10,Clothing and footwear,0.8
+2025-10,Communication,0.1
+2025-10,Education,0.6
+2025-10,Food and non-alcoholic beverages,1.1
+2025-10,"Furnishings, household equipment and routine household maintenance",0.6
+2025-10,Health,1.5
+2025-10,"Housing, water, electricity, gas and other fuels",-3.5
+2025-10,Miscellaneous goods and services,1.1
+2025-10,Recreation and culture,0.9
+2025-10,Restaurants and hotels,1.9
+2025-10,Transport,1.9
+2025-11,"Alcoholic beverages, tobacco",0.9
+2025-11,All goods and services,0.8
+2025-11,Clothing and footwear,1.0
+2025-11,Communication,0.7
+2025-11,Education,0.0
+2025-11,Food and non-alcoholic beverages,1.1
+2025-11,"Furnishings, household equipment and routine household maintenance",0.7
+2025-11,Health,0.5
+2025-11,"Housing, water, electricity, gas and other fuels",-0.3
+2025-11,Miscellaneous goods and services,1.1
+2025-11,Recreation and culture,1.3
+2025-11,Restaurants and hotels,1.0
+2025-11,Transport,0.7
+2025-12,"Alcoholic beverages, tobacco",0.7
+2025-12,All goods and services,0.9
+2025-12,Clothing and footwear,0.7
+2025-12,Communication,-0.3
+2025-12,Education,0.0
+2025-12,Food and non-alcoholic beverages,1.2
+2025-12,"Furnishings, household equipment and routine household maintenance",0.8
+2025-12,Health,0.4
+2025-12,"Housing, water, electricity, gas and other fuels",0.6
+2025-12,Miscellaneous goods and services,1.2
+2025-12,Recreation and culture,2.0
+2025-12,Restaurants and hotels,0.3
+2025-12,Transport,0.4
+2026-01,"Alcoholic beverages, tobacco",0.9
+2026-01,All goods and services,1.0
+2026-01,Clothing and footwear,0.7
+2026-01,Communication,2.2
+2026-01,Education,0.3
+2026-01,Food and non-alcoholic beverages,0.8
+2026-01,"Furnishings, household equipment and routine household maintenance",1.6
+2026-01,Health,1.9
+2026-01,"Housing, water, electricity, gas and other fuels",0.5
+2026-01,Insurance and financial services,4.5
+2026-01,Miscellaneous goods and services,
+2026-01,"Personal care, social protection and other goods and services",2.1
+2026-01,Recreation and culture,0.4
+2026-01,Restaurants and hotels,1.2
+2026-01,Transport,0.3
+2026-02,"Alcoholic beverages, tobacco",4.1
+2026-02,All goods and services,1.1
+2026-02,Clothing and footwear,0.8
+2026-02,Communication,0.2
+2026-02,Education,0.0
+2026-02,Food and non-alcoholic beverages,1.2
+2026-02,"Furnishings, household equipment and routine household maintenance",0.8
+2026-02,Health,1.1
+2026-02,"Housing, water, electricity, gas and other fuels",1.6
+2026-02,Insurance and financial services,0.0
+2026-02,Miscellaneous goods and services,
+2026-02,"Personal care, social protection and other goods and services",1.4
+2026-02,Recreation and culture,1.8
+2026-02,Restaurants and hotels,0.7
+2026-02,Transport,0.2
+2026-03,"Alcoholic beverages, tobacco",0.5
+2026-03,All goods and services,0.6
+2026-03,Clothing and footwear,0.8
+2026-03,Communication,0.2
+2026-03,Education,0.4
+2026-03,Food and non-alcoholic beverages,0.7
+2026-03,"Furnishings, household equipment and routine household maintenance",0.3
+2026-03,Health,1.5
+2026-03,"Housing, water, electricity, gas and other fuels",0.1
+2026-03,Insurance and financial services,-0.6
+2026-03,Miscellaneous goods and services,
+2026-03,"Personal care, social protection and other goods and services",1.0
+2026-03,Recreation and culture,0.3
+2026-03,Restaurants and hotels,0.6
+2026-03,Transport,0.3
+2026-04,"Alcoholic beverages, tobacco",0.8
+2026-04,All goods and services,0.8
+2026-04,Clothing and footwear,0.8
+2026-04,Communication,0.8
+2026-04,Education,0.4
+2026-04,Food and non-alcoholic beverages,0.7
+2026-04,"Furnishings, household equipment and routine household maintenance",0.4
+2026-04,Health,1.5
+2026-04,"Housing, water, electricity, gas and other fuels",0.3
+2026-04,Insurance and financial services,-0.4
+2026-04,Miscellaneous goods and services,
+2026-04,"Personal care, social protection and other goods and services",1.2
+2026-04,Recreation and culture,0.6
+2026-04,Restaurants and hotels,1.1
+2026-04,Transport,1.6
+2026-05,"Alcoholic beverages, tobacco",0.5
+2026-05,All goods and services,0.7
+2026-05,Clothing and footwear,1.0
+2026-05,Communication,0.1
+2026-05,Education,0.2
+2026-05,Food and non-alcoholic beverages,0.4
+2026-05,"Furnishings, household equipment and routine household maintenance",0.3
+2026-05,Health,1.3
+2026-05,"Housing, water, electricity, gas and other fuels",1.0
+2026-05,Insurance and financial services,-0.4
+2026-05,Miscellaneous goods and services,
+2026-05,"Personal care, social protection and other goods and services",0.8
+2026-05,Recreation and culture,2.8
+2026-05,Restaurants and hotels,0.7
+2026-05,Transport,0.6
+2026-06,"Alcoholic beverages, tobacco",0.5
+2026-06,All goods and services,0.8
+2026-06,Clothing and footwear,1.0
+2026-06,Communication,1.5
+2026-06,Education,0.2
+2026-06,Food and non-alcoholic beverages,0.6
+2026-06,"Furnishings, household equipment and routine household maintenance",0.8
+2026-06,Health,1.1
+2026-06,"Housing, water, electricity, gas and other fuels",0.1
+2026-06,Insurance and financial services,0.3
+2026-06,Miscellaneous goods and services,
+2026-06,"Personal care, social protection and other goods and services",1.5
+2026-06,Recreation and culture,3.2
+2026-06,Restaurants and hotels,1.1
+2026-06,Transport,0.6
+2026-07,"Alcoholic beverages, tobacco",0.7
+2026-07,All goods and services,0.6
+2026-07,Clothing and footwear,0.6
+2026-07,Communication,0.2
+2026-07,Education,0.0
+2026-07,Food and non-alcoholic beverages,0.4
+2026-07,"Furnishings, household equipment and routine household maintenance",0.7
+2026-07,Health,1.3
+2026-07,"Housing, water, electricity, gas and other fuels",1.0
+2026-07,Insurance and financial services,-0.4
+2026-07,Miscellaneous goods and services,
+2026-07,"Personal care, social protection and other goods and services",0.6
+2026-07,Recreation and culture,0.9
+2026-07,Restaurants and hotels,0.3
+2026-07,Transport,0.6
+2026-08,"Alcoholic beverages, tobacco",2.1
+2026-08,All goods and services,0.6
+2026-08,Clothing and footwear,0.6
+2026-08,Communication,0.9
+2026-08,Education,1.0
+2026-08,Food and non-alcoholic beverages,-0.2
+2026-08,"Furnishings, household equipment and routine household maintenance",0.9
+2026-08,Health,1.3
+2026-08,"Housing, water, electricity, gas and other fuels",3.5
+2026-08,Insurance and financial services,0.0
+2026-08,Miscellaneous goods and services,
+2026-08,"Personal care, social protection and other goods and services",0.7
+2026-08,Recreation and culture,0.0
+2026-08,Restaurants and hotels,0.2
+2026-08,Transport,-0.6
+2026-09,"Alcoholic beverages, tobacco",1.1
+2026-09,All goods and services,0.6
+2026-09,Clothing and footwear,1.4
+2026-09,Communication,0.2
+2026-09,Education,4.7
+2026-09,Food and non-alcoholic beverages,-0.1
+2026-09,"Furnishings, household equipment and routine household maintenance",0.7
+2026-09,Health,1.3
+2026-09,"Housing, water, electricity, gas and other fuels",1.1
+2026-09,Insurance and financial services,0.2
+2026-09,Miscellaneous goods and services,
+2026-09,"Personal care, social protection and other goods and services",0.4
+2026-09,Recreation and culture,1.1
+2026-09,Restaurants and hotels,1.1
+2026-09,Transport,0.6
+2026-10,"Alcoholic beverages, tobacco",0.6
+2026-10,All goods and services,0.5
+2026-10,Clothing and footwear,1.0
+2026-10,Communication,0.3
+2026-10,Education,0.2
+2026-10,Food and non-alcoholic beverages,0.2
+2026-10,"Furnishings, household equipment and routine household maintenance",0.2
+2026-10,Health,0.7
+2026-10,"Housing, water, electricity, gas and other fuels",0.9
+2026-10,Insurance and financial services,0.0
+2026-10,Miscellaneous goods and services,
+2026-10,"Personal care, social protection and other goods and services",0.6
+2026-10,Recreation and culture,1.0
+2026-10,Restaurants and hotels,0.2
+2026-10,Transport,0.4
+2026-11,"Alcoholic beverages, tobacco",0.9
+2026-11,All goods and services,0.8
+2026-11,Clothing and footwear,0.9
+2026-11,Communication,0.2
+2026-11,Education,0.2
+2026-11,Food and non-alcoholic beverages,0.4
+2026-11,"Furnishings, household equipment and routine household maintenance",1.1
+2026-11,Health,1.1
+2026-11,"Housing, water, electricity, gas and other fuels",2.4
+2026-11,Insurance and financial services,-0.6
+2026-11,Miscellaneous goods and services,
+2026-11,"Personal care, social protection and other goods and services",0.6
+2026-11,Recreation and culture,0.3
+2026-11,Restaurants and hotels,0.8
+2026-11,Transport,0.9

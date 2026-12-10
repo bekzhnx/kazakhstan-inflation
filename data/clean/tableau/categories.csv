@@ -1,0 +1,1414 @@
+date,category,mom_pct,price_index
+2018-01-01,"Alcoholic beverages, tobacco",1.7,100.0
+2018-01-01,All goods and services,0.6,100.0
+2018-01-01,Clothing and footwear,0.4,100.0
+2018-01-01,Communication,0.0,100.0
+2018-01-01,Education,0.5,100.0
+2018-01-01,Food and non-alcoholic beverages,0.6,100.0
+2018-01-01,"Furnishings, household equipment and routine household maintenance",0.4,100.0
+2018-01-01,Health,1.0,100.0
+2018-01-01,"Housing, water, electricity, gas and other fuels",0.9,100.0
+2018-01-01,Miscellaneous goods and services,0.8,100.0
+2018-01-01,Recreation and culture,0.2,100.0
+2018-01-01,Restaurants and hotels,0.3,100.0
+2018-01-01,Transport,0.5,100.0
+2018-02-01,"Alcoholic beverages, tobacco",0.7,100.69999999999999
+2018-02-01,All goods and services,0.7,100.69999999999999
+2018-02-01,Clothing and footwear,0.2,100.2
+2018-02-01,Communication,-0.1,99.9
+2018-02-01,Education,0.6,100.6
+2018-02-01,Food and non-alcoholic beverages,0.8,100.8
+2018-02-01,"Furnishings, household equipment and routine household maintenance",0.4,100.4
+2018-02-01,Health,0.7,100.69999999999999
+2018-02-01,"Housing, water, electricity, gas and other fuels",1.2,101.2
+2018-02-01,Miscellaneous goods and services,0.6,100.6
+2018-02-01,Recreation and culture,-0.1,99.9
+2018-02-01,Restaurants and hotels,0.1,100.1
+2018-02-01,Transport,0.8,100.8
+2018-03-01,"Alcoholic beverages, tobacco",0.9,101.60629999999998
+2018-03-01,All goods and services,0.5,101.20349999999998
+2018-03-01,Clothing and footwear,0.4,100.6008
+2018-03-01,Communication,0.2,100.0998
+2018-03-01,Education,0.1,100.70059999999998
+2018-03-01,Food and non-alcoholic beverages,0.8,101.60640000000001
+2018-03-01,"Furnishings, household equipment and routine household maintenance",0.3,100.70119999999999
+2018-03-01,Health,0.6,101.3042
+2018-03-01,"Housing, water, electricity, gas and other fuels",0.1,101.30119999999998
+2018-03-01,Miscellaneous goods and services,0.6,101.2036
+2018-03-01,Recreation and culture,0.3,100.19969999999998
+2018-03-01,Restaurants and hotels,0.6,100.70059999999998
+2018-03-01,Transport,0.4,101.20320000000001
+2018-04-01,"Alcoholic beverages, tobacco",1.0,102.62236299999998
+2018-04-01,All goods and services,0.4,101.608314
+2018-04-01,Clothing and footwear,0.7,101.3050056
+2018-04-01,Communication,0.2,100.2999996
+2018-04-01,Education,0.0,100.70059999999998
+2018-04-01,Food and non-alcoholic beverages,0.5,102.114432
+2018-04-01,"Furnishings, household equipment and routine household maintenance",0.4,101.10400479999997
+2018-04-01,Health,0.6,101.9120252
+2018-04-01,"Housing, water, electricity, gas and other fuels",0.2,101.50380239999998
+2018-04-01,Miscellaneous goods and services,0.3,101.50721079999998
+2018-04-01,Recreation and culture,0.3,100.50029909999998
+2018-04-01,Restaurants and hotels,0.0,100.70059999999998
+2018-04-01,Transport,0.0,101.20320000000001
+2018-05-01,"Alcoholic beverages, tobacco",0.6,103.23809717799999
+2018-05-01,All goods and services,0.2,101.81153062799999
+2018-05-01,Clothing and footwear,0.8,102.11544564479999
+2018-05-01,Communication,0.2,100.50059959919999
+2018-05-01,Education,0.0,100.70059999999998
+2018-05-01,Food and non-alcoholic beverages,0.0,102.114432
+2018-05-01,"Furnishings, household equipment and routine household maintenance",0.5,101.60952482399996
+2018-05-01,Health,0.5,102.42158532599998
+2018-05-01,"Housing, water, electricity, gas and other fuels",0.0,101.50380239999998
+2018-05-01,Miscellaneous goods and services,0.3,101.81173243239996
+2018-05-01,Recreation and culture,0.4,100.90230029639997
+2018-05-01,Restaurants and hotels,0.3,101.00270179999997
+2018-05-01,Transport,-0.1,101.10199680000001
+2018-06-01,"Alcoholic beverages, tobacco",0.4,103.65104956671199
+2018-06-01,All goods and services,0.2,102.015153689256
+2018-06-01,Clothing and footwear,0.6,102.72813831866881
+2018-06-01,Communication,1.3,101.80710739398957
+2018-06-01,Education,0.5,101.20410299999998
+2018-06-01,Food and non-alcoholic beverages,-0.1,102.01231756799997
+2018-06-01,"Furnishings, household equipment and routine household maintenance",0.5,102.11757244811994
+2018-06-01,Health,0.3,102.72885008197798
+2018-06-01,"Housing, water, electricity, gas and other fuels",-0.1,101.4022985976
+2018-06-01,Miscellaneous goods and services,0.2,102.01535589726475
+2018-06-01,Recreation and culture,0.7,101.60861639847477
+2018-06-01,Restaurants and hotels,0.1,101.10370450179995
+2018-06-01,Transport,0.3,101.40530279039999
+2018-07-01,"Alcoholic beverages, tobacco",1.8,105.51676845891281
+2018-07-01,All goods and services,0.1,102.11716884294523
+2018-07-01,Clothing and footwear,0.6,103.34450714858082
+2018-07-01,Communication,0.7,102.51975714574748
+2018-07-01,Education,0.0,101.20410299999998
+2018-07-01,Food and non-alcoholic beverages,-0.5,101.50225598015999
+2018-07-01,"Furnishings, household equipment and routine household maintenance",0.4,102.52604273791242
+2018-07-01,Health,0.4,103.1397654823059
+2018-07-01,"Housing, water, electricity, gas and other fuels",0.3,101.70650549339277
+2018-07-01,Miscellaneous goods and services,0.4,102.42341732085383
+2018-07-01,Recreation and culture,0.8,102.42148532966256
+2018-07-01,Restaurants and hotels,0.4,101.50811931980715
+2018-07-01,Transport,0.5,101.91232930435197
+2018-08-01,"Alcoholic beverages, tobacco",0.5,106.04435230120734
+2018-08-01,All goods and services,0.2,102.32140318063112
+2018-08-01,Clothing and footwear,0.7,104.06791869862087
+2018-08-01,Communication,0.2,102.72479666003898
+2018-08-01,Education,0.1,101.30530710299996
+2018-08-01,Food and non-alcoholic beverages,-0.2,101.29925146819967
+2018-08-01,"Furnishings, household equipment and routine household maintenance",0.4,102.93614690886406
+2018-08-01,Health,0.4,103.55232454423513
+2018-08-01,"Housing, water, electricity, gas and other fuels",0.2,101.90991850437956
+2018-08-01,Miscellaneous goods and services,0.4,102.83311099013723
+2018-08-01,Recreation and culture,0.5,102.93359275631087
+2018-08-01,Restaurants and hotels,0.1,101.60962743912694
+2018-08-01,Transport,0.3,102.21806629226502
+2018-09-01,"Alcoholic beverages, tobacco",0.6,106.68061841501459
+2018-09-01,All goods and services,0.4,102.73068879335365
+2018-09-01,Clothing and footwear,0.7,104.7963941295112
+2018-09-01,Communication,0.2,102.93024625335904
+2018-09-01,Education,2.4,103.73663447347197
+2018-09-01,Food and non-alcoholic beverages,0.0,101.29925146819967
+2018-09-01,"Furnishings, household equipment and routine household maintenance",0.5,103.45082764340836
+2018-09-01,Health,0.6,104.17363849150054
+2018-09-01,"Housing, water, electricity, gas and other fuels",0.7,102.6232879339102
+2018-09-01,Miscellaneous goods and services,0.4,103.24444343409778
+2018-09-01,Recreation and culture,0.7,103.65412790560502
+2018-09-01,Restaurants and hotels,0.6,102.21928520376169
+2018-09-01,Transport,0.0,102.21806629226502
+2018-10-01,"Alcoholic beverages, tobacco",0.4,107.10734088867466
+2018-10-01,All goods and services,0.4,103.14161154852705
+2018-10-01,Clothing and footwear,0.8,105.63476528254729
+2018-10-01,Communication,0.8,103.75368822338594
+2018-10-01,Education,0.1,103.84037110794542
+2018-10-01,Food and non-alcoholic beverages,0.3,101.60314922260424
+2018-10-01,"Furnishings, household equipment and routine household maintenance",0.7,104.1749834369122
+2018-10-01,Health,0.5,104.69450668395804
+2018-10-01,"Housing, water, electricity, gas and other fuels",-0.1,102.5206646459763
+2018-10-01,Miscellaneous goods and services,0.8,104.07039898157055
+2018-10-01,Recreation and culture,0.6,104.27605267303865
+2018-10-01,Restaurants and hotels,0.4,102.62816234457675
+2018-10-01,Transport,0.3,102.5247204911418
+2018-11-01,"Alcoholic beverages, tobacco",0.5,107.64287759311802
+2018-11-01,All goods and services,0.9,104.06988605246379
+2018-11-01,Clothing and footwear,0.7,106.37420863952511
+2018-11-01,Communication,0.2,103.9611955998327
+2018-11-01,Education,0.2,104.0480518501613
+2018-11-01,Food and non-alcoholic beverages,1.2,102.8223870132755
+2018-11-01,"Furnishings, household equipment and routine household maintenance",1.0,105.21673327128134
+2018-11-01,Health,0.9,105.63675724411365
+2018-11-01,"Housing, water, electricity, gas and other fuels",0.2,102.72570597526824
+2018-11-01,Miscellaneous goods and services,0.9,105.0070325724047
+2018-11-01,Recreation and culture,1.2,105.52736530511513
+2018-11-01,Restaurants and hotels,1.2,103.85970029271168
+2018-11-01,Transport,1.4,103.9600665780178
+2018-12-01,"Alcoholic beverages, tobacco",0.5,108.18109198108358
+2018-12-01,All goods and services,0.7,104.79837525483103
+2018-12-01,Clothing and footwear,0.9,107.33157651728082
+2018-12-01,Communication,0.2,104.16911799103237
+2018-12-01,Education,-0.1,103.94400379831114
+2018-12-01,Food and non-alcoholic beverages,1.3,104.15907804444808
+2018-12-01,"Furnishings, household equipment and routine household maintenance",0.7,105.9532504041803
+2018-12-01,Health,0.6,106.27057778757833
+2018-12-01,"Housing, water, electricity, gas and other fuels",-0.4,102.31480315136716
+2018-12-01,Miscellaneous goods and services,0.8,105.84708883298393
+2018-12-01,Recreation and culture,0.5,106.05500213164069
+2018-12-01,Restaurants and hotels,1.3,105.2098763965169
+2018-12-01,Transport,0.2,104.16798671117382
+2019-01-01,"Alcoholic beverages, tobacco",2.0,110.34471382070525
+2019-01-01,All goods and services,0.5,105.32236713110517
+2019-01-01,Clothing and footwear,0.5,107.86823439986722
+2019-01-01,Communication,0.1,104.2732871090234
+2019-01-01,Education,0.3,104.25583580970607
+2019-01-01,Food and non-alcoholic beverages,1.3,105.51314605902591
+2019-01-01,"Furnishings, household equipment and routine household maintenance",0.7,106.69492315700954
+2019-01-01,Health,0.8,107.12074240987897
+2019-01-01,"Housing, water, electricity, gas and other fuels",-1.0,101.2916551198535
+2019-01-01,Miscellaneous goods and services,0.9,106.79971263248078
+2019-01-01,Recreation and culture,0.4,106.47922214016725
+2019-01-01,Restaurants and hotels,0.7,105.94634553129252
+2019-01-01,Transport,-0.6,103.54297879090677
+2019-02-01,"Alcoholic beverages, tobacco",1.0,111.4481609589123
+2019-02-01,All goods and services,0.3,105.63833423249847
+2019-02-01,Clothing and footwear,0.6,108.5154438062664
+2019-02-01,Communication,0.1,104.3775603961324
+2019-02-01,Education,0.0,104.25583580970607
+2019-02-01,Food and non-alcoholic beverages,1.5,107.09584324991128
+2019-02-01,"Furnishings, household equipment and routine household maintenance",0.4,107.12170284963759
+2019-02-01,Health,0.9,108.08482909156787
+2019-02-01,"Housing, water, electricity, gas and other fuels",-3.3,97.94903050089833
+2019-02-01,Miscellaneous goods and services,0.4,107.22691148301071
+2019-02-01,Recreation and culture,0.8,107.3310559172886
+2019-02-01,Restaurants and hotels,0.4,106.3701309134177
+2019-02-01,Transport,-0.3,103.23234985453405
+2019-03-01,"Alcoholic beverages, tobacco",0.4,111.89395360274794
+2019-03-01,All goods and services,0.5,106.16652590366094
+2019-03-01,Clothing and footwear,0.5,109.05802102529773
+2019-03-01,Communication,0.0,104.3775603961324
+2019-03-01,Education,0.0,104.25583580970607
+2019-03-01,Food and non-alcoholic beverages,1.0,108.1668016824104
+2019-03-01,"Furnishings, household equipment and routine household maintenance",0.5,107.65731136388577
+2019-03-01,Health,0.6,108.73333806611727
+2019-03-01,"Housing, water, electricity, gas and other fuels",0.0,97.94903050089833
+2019-03-01,Miscellaneous goods and services,0.3,107.54859221745974
+2019-03-01,Recreation and culture,0.3,107.65304908504045
+2019-03-01,Restaurants and hotels,0.5,106.90198156798476
+2019-03-01,Transport,0.0,103.23234985453405
+2019-04-01,"Alcoholic beverages, tobacco",0.6,112.56531732436443
+2019-04-01,All goods and services,0.5,106.69735853317923
+2019-04-01,Clothing and footwear,0.5,109.6033111304242
+2019-04-01,Communication,0.1,104.48193795652851
+2019-04-01,Education,0.1,104.36009164551577
+2019-04-01,Food and non-alcoholic beverages,0.9,109.14030289755208
+2019-04-01,"Furnishings, household equipment and routine household maintenance",0.5,108.19559792070518
+2019-04-01,Health,0.7,109.49447143258008
+2019-04-01,"Housing, water, electricity, gas and other fuels",0.0,97.94903050089833
+2019-04-01,Miscellaneous goods and services,0.5,108.08633517854702
+2019-04-01,Recreation and culture,0.5,108.19131433046564
+2019-04-01,Restaurants and hotels,0.3,107.22268751268871
+2019-04-01,Transport,0.0,103.23234985453405
+2019-05-01,"Alcoholic beverages, tobacco",0.5,113.12814391098624
+2019-05-01,All goods and services,0.6,107.33754268437832
+2019-05-01,Clothing and footwear,0.5,110.15132768607631
+2019-05-01,Communication,0.1,104.58641989448503
+2019-05-01,Education,-0.1,104.25573155387025
+2019-05-01,Food and non-alcoholic beverages,0.9,110.12256562363004
+2019-05-01,"Furnishings, household equipment and routine household maintenance",0.6,108.84477150822943
+2019-05-01,Health,1.0,110.58941614690589
+2019-05-01,"Housing, water, electricity, gas and other fuels",0.1,98.04697953139922
+2019-05-01,Miscellaneous goods and services,0.6,108.7348531896183
+2019-05-01,Recreation and culture,0.7,108.9486535307789
+2019-05-01,Restaurants and hotels,0.7,107.97324632527751
+2019-05-01,Transport,0.0,103.23234985453405
+2019-06-01,"Alcoholic beverages, tobacco",0.5,113.69378463054116
+2019-06-01,All goods and services,0.2,107.55221776974709
+2019-06-01,Clothing and footwear,0.6,110.81223565219278
+2019-06-01,Communication,0.2,104.795592734274
+2019-06-01,Education,0.0,104.25573155387025
+2019-06-01,Food and non-alcoholic beverages,0.1,110.23268818925365
+2019-06-01,"Furnishings, household equipment and routine household maintenance",0.5,109.38899536577055
+2019-06-01,Health,0.6,111.25295264378734
+2019-06-01,"Housing, water, electricity, gas and other fuels",-0.2,97.85088557233641
+2019-06-01,Miscellaneous goods and services,0.3,109.06105774918716
+2019-06-01,Recreation and culture,0.9,109.92919141255588
+2019-06-01,Restaurants and hotels,0.5,108.5131125569039
+2019-06-01,Transport,0.2,103.43881455424311
+2019-07-01,"Alcoholic beverages, tobacco",2.2,116.19504789241306
+2019-07-01,All goods and services,0.2,107.76732220528658
+2019-07-01,Clothing and footwear,0.2,111.03386012349716
+2019-07-01,Communication,0.0,104.795592734274
+2019-07-01,Education,0.0,104.25573155387025
+2019-07-01,Food and non-alcoholic beverages,0.0,110.23268818925365
+2019-07-01,"Furnishings, household equipment and routine household maintenance",0.3,109.71716235186786
+2019-07-01,Health,0.3,111.58671150171868
+2019-07-01,"Housing, water, electricity, gas and other fuels",0.0,97.85088557233641
+2019-07-01,Miscellaneous goods and services,0.2,109.27917986468552
+2019-07-01,Recreation and culture,0.8,110.80862494385633
+2019-07-01,Restaurants and hotels,0.2,108.73013878201772
+2019-07-01,Transport,0.3,103.74913099790584
+2019-08-01,"Alcoholic beverages, tobacco",0.3,116.54363303609028
+2019-08-01,All goods and services,0.2,107.98285684969716
+2019-08-01,Clothing and footwear,0.6,111.70006328423814
+2019-08-01,Communication,0.1,104.90038832700826
+2019-08-01,Education,0.0,104.25573155387025
+2019-08-01,Food and non-alcoholic beverages,0.1,110.34292087744288
+2019-08-01,"Furnishings, household equipment and routine household maintenance",0.4,110.15603100127534
+2019-08-01,Health,0.2,111.80988492472213
+2019-08-01,"Housing, water, electricity, gas and other fuels",0.1,97.94873645790874
+2019-08-01,Miscellaneous goods and services,0.4,109.71629658414426
+2019-08-01,Recreation and culture,0.7,111.58428531846332
+2019-08-01,Restaurants and hotels,0.3,109.05632919836377
+2019-08-01,Transport,0.1,103.85288012890372
+2019-09-01,"Alcoholic beverages, tobacco",0.4,117.00980756823465
+2019-09-01,All goods and services,0.3,108.30680542024622
+2019-09-01,Clothing and footwear,0.5,112.25856360065931
+2019-09-01,Communication,0.1,105.00528871533525
+2019-09-01,Education,1.3,105.61105606407055
+2019-09-01,Food and non-alcoholic beverages,0.1,110.45326379832032
+2019-09-01,"Furnishings, household equipment and routine household maintenance",0.5,110.70681115628169
+2019-09-01,Health,0.4,112.25712446442103
+2019-09-01,"Housing, water, electricity, gas and other fuels",0.2,98.14463393082455
+2019-09-01,Miscellaneous goods and services,0.5,110.26487806706497
+2019-09-01,Recreation and culture,0.5,112.14220674505562
+2019-09-01,Restaurants and hotels,0.5,109.60161084435558
+2019-09-01,Transport,0.1,103.9567330090326
+2019-10-01,"Alcoholic beverages, tobacco",0.4,117.47784679850758
+2019-10-01,All goods and services,0.6,108.95664625276771
+2019-10-01,Clothing and footwear,0.7,113.04437354586392
+2019-10-01,Communication,0.2,105.21529929276592
+2019-10-01,Education,0.1,105.71666712013462
+2019-10-01,Food and non-alcoholic beverages,0.9,111.4473431725052
+2019-10-01,"Furnishings, household equipment and routine household maintenance",0.3,111.03893158975053
+2019-10-01,Health,0.2,112.48163871334987
+2019-10-01,"Housing, water, electricity, gas and other fuels",0.4,98.53721246654786
+2019-10-01,Miscellaneous goods and services,0.4,110.70593757933322
+2019-10-01,Recreation and culture,0.2,112.36649115854573
+2019-10-01,Restaurants and hotels,0.2,109.82081406604429
+2019-10-01,Transport,0.2,104.16464647505069
+2019-11-01,"Alcoholic beverages, tobacco",0.5,118.06523603250012
+2019-11-01,All goods and services,0.7,109.71934277653708
+2019-11-01,Clothing and footwear,0.6,113.7226397871391
+2019-11-01,Communication,0.1,105.32051459205867
+2019-11-01,Education,0.0,105.71666712013462
+2019-11-01,Food and non-alcoholic beverages,1.2,112.78471129057526
+2019-11-01,"Furnishings, household equipment and routine household maintenance",0.4,111.48308731610955
+2019-11-01,Health,0.3,112.8190836294899
+2019-11-01,"Housing, water, electricity, gas and other fuels",0.8,99.32551016628024
+2019-11-01,Miscellaneous goods and services,0.5,111.25946726722988
+2019-11-01,Recreation and culture,0.0,112.36649115854573
+2019-11-01,Restaurants and hotels,0.4,110.26009732230845
+2019-11-01,Transport,0.3,104.47714041447583
+2019-12-01,"Alcoholic beverages, tobacco",0.4,118.53749697663012
+2019-12-01,All goods and services,0.7,110.48737817597282
+2019-12-01,Clothing and footwear,0.8,114.63242090543622
+2019-12-01,Communication,0.0,105.32051459205867
+2019-12-01,Education,0.0,105.71666712013462
+2019-12-01,Food and non-alcoholic beverages,1.1,114.02534311477157
+2019-12-01,"Furnishings, household equipment and routine household maintenance",0.7,112.26346892732231
+2019-12-01,Health,0.5,113.38317904763733
+2019-12-01,"Housing, water, electricity, gas and other fuels",0.2,99.5241611866128
+2019-12-01,Miscellaneous goods and services,0.6,111.92702407083326
+2019-12-01,Recreation and culture,0.5,112.92832361433844
+2019-12-01,Restaurants and hotels,0.8,111.14217810088694
+2019-12-01,Transport,0.4,104.89504897613374
+2020-01-01,"Alcoholic beverages, tobacco",0.8,119.48579695244317
+2020-01-01,All goods and services,0.7,111.26078982320462
+2020-01-01,Clothing and footwear,0.2,114.8616857472471
+2020-01-01,Communication,0.3,105.63647613583483
+2020-01-01,Education,0.1,105.82238378725472
+2020-01-01,Food and non-alcoholic beverages,1.0,115.16559654591929
+2020-01-01,"Furnishings, household equipment and routine household maintenance",0.4,112.71252280303159
+2020-01-01,Health,0.4,113.83671176382788
+2020-01-01,"Housing, water, electricity, gas and other fuels",0.3,99.82273367017262
+2020-01-01,Miscellaneous goods and services,0.4,112.3747321671166
+2020-01-01,Recreation and culture,0.3,113.26710858518145
+2020-01-01,Restaurants and hotels,0.2,111.3644624570887
+2020-01-01,Transport,1.6,106.57336975975187
+2020-02-01,"Alcoholic beverages, tobacco",0.8,120.44168332806271
+2020-02-01,All goods and services,0.6,111.92835456214385
+2020-02-01,Clothing and footwear,0.2,115.09140911874158
+2020-02-01,Communication,0.1,105.74211261197064
+2020-02-01,Education,0.6,106.45731808997824
+2020-02-01,Food and non-alcoholic beverages,0.9,116.20208691483256
+2020-02-01,"Furnishings, household equipment and routine household maintenance",0.5,113.27608541704674
+2020-02-01,Health,0.5,114.405895322647
+2020-02-01,"Housing, water, electricity, gas and other fuels",0.6,100.42167007219366
+2020-02-01,Miscellaneous goods and services,0.3,112.71185636361794
+2020-02-01,Recreation and culture,0.2,113.49364280235181
+2020-02-01,Restaurants and hotels,0.3,111.69855584445996
+2020-02-01,Transport,0.8,107.42595671782989
+2020-03-01,"Alcoholic beverages, tobacco",0.6,121.16433342803109
+2020-03-01,All goods and services,0.9,112.93570975320313
+2020-03-01,Clothing and footwear,0.2,115.32159193697906
+2020-03-01,Communication,0.8,106.5880495128664
+2020-03-01,Education,0.1,106.56377540806821
+2020-03-01,Food and non-alcoholic beverages,1.7,118.1775223923847
+2020-03-01,"Furnishings, household equipment and routine household maintenance",0.4,113.72918975871494
+2020-03-01,Health,0.4,114.86351890393757
+2020-03-01,"Housing, water, electricity, gas and other fuels",0.2,100.62251341233805
+2020-03-01,Miscellaneous goods and services,0.6,113.38812750179966
+2020-03-01,Recreation and culture,0.2,113.72063008795652
+2020-03-01,Restaurants and hotels,0.1,111.81025440030442
+2020-03-01,Transport,1.0,108.5002162850082
+2020-04-01,"Alcoholic beverages, tobacco",0.8,122.13364809545533
+2020-04-01,All goods and services,0.9,113.95213114098195
+2020-04-01,Clothing and footwear,0.1,115.43691352891602
+2020-04-01,Communication,0.4,107.01440171091787
+2020-04-01,Education,0.0,106.56377540806821
+2020-04-01,Food and non-alcoholic beverages,1.9,120.42289531784
+2020-04-01,"Furnishings, household equipment and routine household maintenance",0.7,114.52529408702591
+2020-04-01,Health,1.0,116.01215409297696
+2020-04-01,"Housing, water, electricity, gas and other fuels",-0.1,100.52189089892572
+2020-04-01,Miscellaneous goods and services,0.8,114.29523252181404
+2020-04-01,Recreation and culture,0.0,113.72063008795652
+2020-04-01,Restaurants and hotels,0.0,111.81025440030442
+2020-04-01,Transport,-0.2,108.28321585243816
+2020-05-01,"Alcoholic beverages, tobacco",1.0,123.35498457640988
+2020-05-01,All goods and services,0.5,114.52189179668683
+2020-05-01,Clothing and footwear,0.4,115.89866118303169
+2020-05-01,Communication,0.2,107.2284305143397
+2020-05-01,Education,0.0,106.56377540806821
+2020-05-01,Food and non-alcoholic beverages,1.2,121.86797006165409
+2020-05-01,"Furnishings, household equipment and routine household maintenance",0.7,115.32697114563508
+2020-05-01,Health,1.1,117.28828778799969
+2020-05-01,"Housing, water, electricity, gas and other fuels",-1.2,99.3156282081386
+2020-05-01,Miscellaneous goods and services,0.9,115.32388961451035
+2020-05-01,Recreation and culture,0.1,113.83435071804446
+2020-05-01,Restaurants and hotels,0.1,111.92206465470471
+2020-05-01,Transport,0.0,108.28321585243816
+2020-06-01,"Alcoholic beverages, tobacco",0.7,124.21846946844472
+2020-06-01,All goods and services,0.4,114.97997936387358
+2020-06-01,Clothing and footwear,0.6,116.59405315012987
+2020-06-01,Communication,0.0,107.2284305143397
+2020-06-01,Education,0.0,106.56377540806821
+2020-06-01,Food and non-alcoholic beverages,0.5,122.47730991196235
+2020-06-01,"Furnishings, household equipment and routine household maintenance",1.1,116.59556782823705
+2020-06-01,Health,0.7,118.10930580251568
+2020-06-01,"Housing, water, electricity, gas and other fuels",0.2,99.51425946455488
+2020-06-01,Miscellaneous goods and services,0.6,116.01583295219741
+2020-06-01,Recreation and culture,0.2,114.06201941948055
+2020-06-01,Restaurants and hotels,1.1,113.15320736590647
+2020-06-01,Transport,-0.1,108.17493263658574
+2020-07-01,"Alcoholic beverages, tobacco",2.1,126.82705732728206
+2020-07-01,All goods and services,0.3,115.3249193019652
+2020-07-01,Clothing and footwear,0.2,116.82724125643014
+2020-07-01,Communication,0.1,107.33565894485405
+2020-07-01,Education,0.0,106.56377540806821
+2020-07-01,Food and non-alcoholic beverages,0.2,122.72226453178628
+2020-07-01,"Furnishings, household equipment and routine household maintenance",0.5,117.17854566737822
+2020-07-01,Health,0.3,118.46363371992321
+2020-07-01,"Housing, water, electricity, gas and other fuels",0.6,100.11134502134223
+2020-07-01,Miscellaneous goods and services,0.4,116.47989628400622
+2020-07-01,Recreation and culture,0.1,114.17608143890001
+2020-07-01,Restaurants and hotels,0.2,113.37951378063826
+2020-07-01,Transport,-0.1,108.06675770394914
+2020-08-01,"Alcoholic beverages, tobacco",1.1,128.22215495788214
+2020-08-01,All goods and services,0.1,115.44024422126715
+2020-08-01,Clothing and footwear,0.5,117.41137746271228
+2020-08-01,Communication,0.1,107.4429946037989
+2020-08-01,Education,0.0,106.56377540806821
+2020-08-01,Food and non-alcoholic beverages,-0.3,122.35409773819093
+2020-08-01,"Furnishings, household equipment and routine household maintenance",0.4,117.64725985004773
+2020-08-01,Health,0.9,119.52980642340252
+2020-08-01,"Housing, water, electricity, gas and other fuels",0.3,100.41167905640624
+2020-08-01,Miscellaneous goods and services,0.9,117.52821535056226
+2020-08-01,Recreation and culture,0.2,114.40443360177781
+2020-08-01,Restaurants and hotels,0.6,114.05979086332209
+2020-08-01,Transport,0.1,108.17482446165307
+2020-09-01,"Alcoholic beverages, tobacco",0.5,128.86326573267152
+2020-09-01,All goods and services,0.3,115.78656495393093
+2020-09-01,Clothing and footwear,0.5,117.99843435002583
+2020-09-01,Communication,0.2,107.6578805930065
+2020-09-01,Education,2.3,109.01474224245375
+2020-09-01,Food and non-alcoholic beverages,0.0,122.35409773819093
+2020-09-01,"Furnishings, household equipment and routine household maintenance",0.4,118.11784888944791
+2020-09-01,Health,0.3,119.88839584267272
+2020-09-01,"Housing, water, electricity, gas and other fuels",0.5,100.91373745168826
+2020-09-01,Miscellaneous goods and services,0.5,118.11585642731505
+2020-09-01,Recreation and culture,0.4,114.86205133618492
+2020-09-01,Restaurants and hotels,0.5,114.63008981763869
+2020-09-01,Transport,0.1,108.28299928611472
+2020-10-01,"Alcoholic beverages, tobacco",1.0,130.15189838999825
+2020-10-01,All goods and services,0.6,116.48128434365452
+2020-10-01,Clothing and footwear,0.6,118.706424956126
+2020-10-01,Communication,0.1,107.76553847359949
+2020-10-01,Education,0.5,109.55981595366602
+2020-10-01,Food and non-alcoholic beverages,0.8,123.33293052009647
+2020-10-01,"Furnishings, household equipment and routine household maintenance",0.7,118.94467383167404
+2020-10-01,Health,0.5,120.48783782188607
+2020-10-01,"Housing, water, electricity, gas and other fuels",0.8,101.72104735130176
+2020-10-01,Miscellaneous goods and services,0.5,118.70643570945163
+2020-10-01,Recreation and culture,0.3,115.20663749019346
+2020-10-01,Restaurants and hotels,0.5,115.20324026672688
+2020-10-01,Transport,0.1,108.39128228540082
+2020-11-01,"Alcoholic beverages, tobacco",0.5,130.80265788194822
+2020-11-01,All goods and services,0.9,117.5296159027474
+2020-11-01,Clothing and footwear,0.7,119.53736993081887
+2020-11-01,Communication,0.1,107.87330401207306
+2020-11-01,Education,0.1,109.66937576961968
+2020-11-01,Food and non-alcoholic beverages,1.3,124.93625861685771
+2020-11-01,"Furnishings, household equipment and routine household maintenance",0.8,119.89623122232744
+2020-11-01,Health,0.5,121.09027701099551
+2020-11-01,"Housing, water, electricity, gas and other fuels",1.4,103.14514201421999
+2020-11-01,Miscellaneous goods and services,0.5,119.29996788799887
+2020-11-01,Recreation and culture,0.9,116.24349722760519
+2020-11-01,Restaurants and hotels,0.9,116.24006942912742
+2020-11-01,Transport,0.0,108.39128228540082
+2020-12-01,"Alcoholic beverages, tobacco",0.5,131.45667117135795
+2020-12-01,All goods and services,0.9,118.58738244587211
+2020-12-01,Clothing and footwear,0.4,120.01551941054214
+2020-12-01,Communication,0.1,107.98117731608512
+2020-12-01,Education,0.2,109.88871452115892
+2020-12-01,Food and non-alcoholic beverages,1.6,126.93523875472744
+2020-12-01,"Furnishings, household equipment and routine household maintenance",0.7,120.7355048408837
+2020-12-01,Health,0.5,121.69572839605047
+2020-12-01,"Housing, water, electricity, gas and other fuels",0.0,103.14514201421999
+2020-12-01,Miscellaneous goods and services,1.0,120.49296756687886
+2020-12-01,Recreation and culture,0.5,116.8247147137432
+2020-12-01,Restaurants and hotels,2.5,119.14607116485558
+2020-12-01,Transport,0.3,108.71645613225702
+2021-01-01,"Alcoholic beverages, tobacco",1.2,133.03415122541423
+2021-01-01,All goods and services,0.6,119.29890674054732
+2021-01-01,Clothing and footwear,0.3,120.37556596877374
+2021-01-01,Communication,0.1,108.0891584934012
+2021-01-01,Education,0.0,109.88871452115892
+2021-01-01,Food and non-alcoholic beverages,1.0,128.20459114227472
+2021-01-01,"Furnishings, household equipment and routine household maintenance",0.2,120.97697585056548
+2021-01-01,Health,0.4,122.18251130963466
+2021-01-01,"Housing, water, electricity, gas and other fuels",0.6,103.7640128663053
+2021-01-01,Miscellaneous goods and services,0.3,120.85444646957949
+2021-01-01,Recreation and culture,0.2,117.0583641431707
+2021-01-01,Restaurants and hotels,0.0,119.14607116485558
+2021-01-01,Transport,0.1,108.82517258838926
+2021-02-01,"Alcoholic beverages, tobacco",1.3,134.76359519134462
+2021-02-01,All goods and services,0.7,120.13399908773114
+2021-02-01,Clothing and footwear,0.5,120.97744379861761
+2021-02-01,Communication,0.3,108.4134259688814
+2021-02-01,Education,0.1,109.99860323568006
+2021-02-01,Food and non-alcoholic beverages,1.1,129.61484164483971
+2021-02-01,"Furnishings, household equipment and routine household maintenance",0.5,121.58186072981829
+2021-02-01,Health,0.5,122.79342386618283
+2021-02-01,"Housing, water, electricity, gas and other fuels",0.3,104.0753049049042
+2021-02-01,Miscellaneous goods and services,0.4,121.3378642554578
+2021-02-01,Recreation and culture,0.3,117.4095392356002
+2021-02-01,Restaurants and hotels,0.1,119.26521723602042
+2021-02-01,Transport,0.4,109.26047327874282
+2021-03-01,"Alcoholic beverages, tobacco",0.7,135.70694035768403
+2021-03-01,All goods and services,0.6,120.85480308225753
+2021-03-01,Clothing and footwear,0.3,121.34037613001345
+2021-03-01,Communication,0.4,108.84707967275693
+2021-03-01,Education,0.1,110.10860183891573
+2021-03-01,Food and non-alcoholic beverages,0.8,130.65176037799844
+2021-03-01,"Furnishings, household equipment and routine household maintenance",0.1,121.70344259054811
+2021-03-01,Health,0.4,123.28459756164759
+2021-03-01,"Housing, water, electricity, gas and other fuels",0.1,104.17938020980908
+2021-03-01,Miscellaneous goods and services,0.4,121.82321571247962
+2021-03-01,Recreation and culture,-0.1,117.2921296963646
+2021-03-01,Restaurants and hotels,0.1,119.38448245325641
+2021-03-01,Transport,1.9,111.33642227103893
+2021-04-01,"Alcoholic beverages, tobacco",0.5,136.38547505947244
+2021-04-01,All goods and services,0.9,121.94249630999785
+2021-04-01,Clothing and footwear,0.4,121.82573763453351
+2021-04-01,Communication,0.3,109.17362091177519
+2021-04-01,Education,0.5,110.6591448481103
+2021-04-01,Food and non-alcoholic beverages,1.0,131.95827798177842
+2021-04-01,"Furnishings, household equipment and routine household maintenance",0.6,122.4336632460914
+2021-04-01,Health,0.3,123.65445135433251
+2021-04-01,"Housing, water, electricity, gas and other fuels",0.5,104.70027711085812
+2021-04-01,Miscellaneous goods and services,0.7,122.67597822246697
+2021-04-01,Recreation and culture,0.0,117.2921296963646
+2021-04-01,Restaurants and hotels,1.1,120.69771176024221
+2021-04-01,Transport,2.1,113.67448713873074
+2021-05-01,"Alcoholic beverages, tobacco",0.7,137.34017338488874
+2021-05-01,All goods and services,0.7,122.79609378416782
+2021-05-01,Clothing and footwear,0.7,122.67851779797523
+2021-05-01,Communication,0.4,109.61031539542228
+2021-05-01,Education,0.1,110.76980399295839
+2021-05-01,Food and non-alcoholic beverages,0.8,133.01394420563264
+2021-05-01,"Furnishings, household equipment and routine household maintenance",0.3,122.80096423582964
+2021-05-01,Health,0.5,124.27272361110415
+2021-05-01,"Housing, water, electricity, gas and other fuels",0.6,105.32847877352327
+2021-05-01,Miscellaneous goods and services,0.7,123.53471007002422
+2021-05-01,Recreation and culture,-0.2,117.05754543697186
+2021-05-01,Restaurants and hotels,0.6,121.42189803080367
+2021-05-01,Transport,1.5,115.37960444581168
+2021-06-01,"Alcoholic beverages, tobacco",0.8,138.43889477196785
+2021-06-01,All goods and services,1.1,124.14685081579367
+2021-06-01,Clothing and footwear,0.7,123.53726742256103
+2021-06-01,Communication,0.2,109.82953602621312
+2021-06-01,Education,0.1,110.88057379695132
+2021-06-01,Food and non-alcoholic beverages,1.7,135.2751812571284
+2021-06-01,"Furnishings, household equipment and routine household maintenance",1.3,124.39737677089542
+2021-06-01,Health,0.6,125.01835995277078
+2021-06-01,"Housing, water, electricity, gas and other fuels",0.6,105.9604496461644
+2021-06-01,Miscellaneous goods and services,0.7,124.39945304051436
+2021-06-01,Recreation and culture,1.2,118.46223598221553
+2021-06-01,Restaurants and hotels,0.3,121.78616372489608
+2021-06-01,Transport,1.1,116.6487800947156
+2021-07-01,"Alcoholic beverages, tobacco",2.2,141.48455045695115
+2021-07-01,All goods and services,0.7,125.01587877150419
+2021-07-01,Clothing and footwear,0.4,124.0314164922513
+2021-07-01,Communication,0.1,109.93936556223933
+2021-07-01,Education,0.0,110.88057379695132
+2021-07-01,Food and non-alcoholic beverages,0.6,136.08683234467117
+2021-07-01,"Furnishings, household equipment and routine household maintenance",0.8,125.39255578506258
+2021-07-01,Health,0.3,125.39341503262906
+2021-07-01,"Housing, water, electricity, gas and other fuels",1.3,107.33793549156452
+2021-07-01,Miscellaneous goods and services,0.4,124.89705085267641
+2021-07-01,Recreation and culture,0.3,118.81762269016217
+2021-07-01,Restaurants and hotels,0.8,122.76045303469525
+2021-07-01,Transport,0.8,117.58197033547333
+2021-08-01,"Alcoholic beverages, tobacco",0.7,142.4749423101498
+2021-08-01,All goods and services,0.5,125.6409581653617
+2021-08-01,Clothing and footwear,0.8,125.0236678241893
+2021-08-01,Communication,0.2,110.15924429336381
+2021-08-01,Education,0.2,111.10233494454525
+2021-08-01,Food and non-alcoholic beverages,0.1,136.2229191770158
+2021-08-01,"Furnishings, household equipment and routine household maintenance",0.5,126.01951856398787
+2021-08-01,Health,0.8,126.3965623528901
+2021-08-01,"Housing, water, electricity, gas and other fuels",1.6,109.05534245942957
+2021-08-01,Miscellaneous goods and services,0.6,125.64643315779247
+2021-08-01,Recreation and culture,0.5,119.41171080361298
+2021-08-01,Restaurants and hotels,1.0,123.98805756504221
+2021-08-01,Transport,-0.3,117.2292244244669
+2021-09-01,"Alcoholic beverages, tobacco",0.3,142.90236713708023
+2021-09-01,All goods and services,0.4,126.14352199802315
+2021-09-01,Clothing and footwear,0.4,125.52376249548604
+2021-09-01,Communication,0.1,110.26940353765717
+2021-09-01,Education,6.3,118.1017820460516
+2021-09-01,Food and non-alcoholic beverages,0.1,136.3591420961928
+2021-09-01,"Furnishings, household equipment and routine household maintenance",0.8,127.02767471249979
+2021-09-01,Health,0.2,126.64935547759588
+2021-09-01,"Housing, water, electricity, gas and other fuels",0.7,109.81872985664556
+2021-09-01,Miscellaneous goods and services,0.3,126.02337245726582
+2021-09-01,Recreation and culture,0.2,119.65053422522021
+2021-09-01,Restaurants and hotels,0.2,124.23603368017228
+2021-09-01,Transport,0.0,117.2292244244669
+2021-10-01,"Alcoholic beverages, tobacco",0.1,143.0452695042173
+2021-10-01,All goods and services,0.7,127.02652665200928
+2021-10-01,Clothing and footwear,0.4,126.025857545468
+2021-10-01,Communication,1.0,111.37209757303374
+2021-10-01,Education,0.4,118.57418917423581
+2021-10-01,Food and non-alcoholic beverages,0.7,137.31365609086617
+2021-10-01,"Furnishings, household equipment and routine household maintenance",0.3,127.40875773663727
+2021-10-01,Health,0.4,127.15595289950627
+2021-10-01,"Housing, water, electricity, gas and other fuels",0.8,110.69727969549872
+2021-10-01,Miscellaneous goods and services,0.4,126.5274659470949
+2021-10-01,Recreation and culture,0.5,120.2487868963463
+2021-10-01,Restaurants and hotels,0.9,125.35415798329383
+2021-10-01,Transport,1.7,119.22212123968283
+2021-11-01,"Alcoholic beverages, tobacco",0.7,144.0465863907468
+2021-11-01,All goods and services,0.7,127.91571233857333
+2021-11-01,Clothing and footwear,0.0,126.025857545468
+2021-11-01,Communication,0.2,111.59484176817982
+2021-11-01,Education,0.0,118.57418917423581
+2021-11-01,Food and non-alcoholic beverages,0.9,138.54947899568396
+2021-11-01,"Furnishings, household equipment and routine household maintenance",0.1,127.53616649437389
+2021-11-01,Health,0.4,127.66457671110429
+2021-11-01,"Housing, water, electricity, gas and other fuels",1.1,111.9149497721492
+2021-11-01,Miscellaneous goods and services,0.1,126.65399341304197
+2021-11-01,Recreation and culture,0.1,120.36903568324264
+2021-11-01,Restaurants and hotels,0.2,125.60486629926042
+2021-11-01,Transport,1.8,121.36811942199712
+2021-12-01,"Alcoholic beverages, tobacco",0.6,144.91086590909129
+2021-12-01,All goods and services,0.6,128.68320661260478
+2021-12-01,Clothing and footwear,0.4,126.52996097564989
+2021-12-01,Communication,0.1,111.70643660994799
+2021-12-01,Education,0.0,118.57418917423581
+2021-12-01,Food and non-alcoholic beverages,0.6,139.38077586965804
+2021-12-01,"Furnishings, household equipment and routine household maintenance",0.8,128.5564558263289
+2021-12-01,Health,0.3,128.0475704412376
+2021-12-01,"Housing, water, electricity, gas and other fuels",0.6,112.58643947078208
+2021-12-01,Miscellaneous goods and services,0.7,127.54057136693326
+2021-12-01,Recreation and culture,0.9,121.45235700439181
+2021-12-01,Restaurants and hotels,0.4,126.10728576445747
+2021-12-01,Transport,1.0,122.58180061621708
+2022-01-01,"Alcoholic beverages, tobacco",0.8,146.07015283636403
+2022-01-01,All goods and services,0.7,129.583989058893
+2022-01-01,Clothing and footwear,0.3,126.90955085857682
+2022-01-01,Communication,0.5,112.26496879299772
+2022-01-01,Education,0.2,118.81133755258429
+2022-01-01,Food and non-alcoholic beverages,1.0,140.77458362835463
+2022-01-01,"Furnishings, household equipment and routine household maintenance",0.6,129.32779456128688
+2022-01-01,Health,0.6,128.81585586388502
+2022-01-01,"Housing, water, electricity, gas and other fuels",0.4,113.03678522866521
+2022-01-01,Miscellaneous goods and services,0.6,128.30581479513486
+2022-01-01,Recreation and culture,1.0,122.66688057443574
+2022-01-01,Restaurants and hotels,0.3,126.48560762175083
+2022-01-01,Transport,0.3,122.94954601806572
+2022-02-01,"Alcoholic beverages, tobacco",0.9,147.3847842118913
+2022-02-01,All goods and services,0.8,130.62066097136415
+2022-02-01,Clothing and footwear,0.4,127.41718906201113
+2022-02-01,Communication,-0.4,111.81590891782574
+2022-02-01,Education,0.3,119.16777156524203
+2022-02-01,Food and non-alcoholic beverages,1.2,142.46387863189486
+2022-02-01,"Furnishings, household equipment and routine household maintenance",1.1,130.750400301461
+2022-02-01,Health,1.3,130.4904619901155
+2022-02-01,"Housing, water, electricity, gas and other fuels",0.3,113.3758955843512
+2022-02-01,Miscellaneous goods and services,1.0,129.58887294308622
+2022-02-01,Recreation and culture,1.0,123.89354938018009
+2022-02-01,Restaurants and hotels,1.1,127.87694930559009
+2022-02-01,Transport,0.3,123.31839465611989
+2022-03-01,"Alcoholic beverages, tobacco",3.0,151.80632773824803
+2022-03-01,All goods and services,3.7,135.4536254273046
+2022-03-01,Clothing and footwear,1.6,129.4558640870033
+2022-03-01,Communication,1.5,113.49314755159313
+2022-03-01,Education,0.5,119.76361042306823
+2022-03-01,Food and non-alcoholic beverages,5.9,150.86924747117664
+2022-03-01,"Furnishings, household equipment and routine household maintenance",5.8,138.33392351894577
+2022-03-01,Health,2.7,134.01370446384863
+2022-03-01,"Housing, water, electricity, gas and other fuels",1.1,114.62303043577904
+2022-03-01,Miscellaneous goods and services,4.0,134.77242786080964
+2022-03-01,Recreation and culture,2.0,126.3714203677837
+2022-03-01,Restaurants and hotels,3.9,132.8641503285081
+2022-03-01,Transport,0.8,124.30494181336884
+2022-04-01,"Alcoholic beverages, tobacco",1.9,154.6906479652747
+2022-04-01,All goods and services,2.0,138.16269793585067
+2022-04-01,Clothing and footwear,1.7,131.65661377648237
+2022-04-01,Communication,-1.2,112.13122978097401
+2022-04-01,Education,1.0,120.96124652729891
+2022-04-01,Food and non-alcoholic beverages,3.2,155.6970633902543
+2022-04-01,"Furnishings, household equipment and routine household maintenance",0.4,138.88725921302154
+2022-04-01,Health,1.9,136.55996484866174
+2022-04-01,"Housing, water, electricity, gas and other fuels",0.9,115.65463770970103
+2022-04-01,Miscellaneous goods and services,3.4,139.35469040807718
+2022-04-01,Recreation and culture,-1.6,124.34947764189917
+2022-04-01,Restaurants and hotels,3.4,137.38153143967736
+2022-04-01,Transport,0.4,124.80216158062231
+2022-05-01,"Alcoholic beverages, tobacco",2.3,158.24853286847602
+2022-05-01,All goods and services,1.4,140.09697570695258
+2022-05-01,Clothing and footwear,1.5,133.6314629831296
+2022-05-01,Communication,-0.6,111.45844240228817
+2022-05-01,Education,1.0,122.1708589925719
+2022-05-01,Food and non-alcoholic beverages,1.7,158.3439134678886
+2022-05-01,"Furnishings, household equipment and routine household maintenance",1.7,141.2483426196429
+2022-05-01,Health,1.6,138.74492428624032
+2022-05-01,"Housing, water, electricity, gas and other fuels",0.6,116.34856553595925
+2022-05-01,Miscellaneous goods and services,2.6,142.97791235868718
+2022-05-01,Recreation and culture,0.5,124.97122503010864
+2022-05-01,Restaurants and hotels,1.2,139.03010981695348
+2022-05-01,Transport,0.4,125.30137022694481
+2022-06-01,"Alcoholic beverages, tobacco",1.7,160.93875792724012
+2022-06-01,All goods and services,1.6,142.33852731826383
+2022-06-01,Clothing and footwear,1.4,135.50230346489343
+2022-06-01,Communication,0.7,112.23865149910417
+2022-06-01,Education,0.1,122.29302985156446
+2022-06-01,Food and non-alcoholic beverages,1.9,161.35244782377848
+2022-06-01,"Furnishings, household equipment and routine household maintenance",3.6,146.33328295395006
+2022-06-01,Health,1.8,141.24233292339267
+2022-06-01,"Housing, water, electricity, gas and other fuels",0.4,116.8139597981031
+2022-06-01,Miscellaneous goods and services,2.7,146.83831599237172
+2022-06-01,Recreation and culture,2.3,127.84556320580114
+2022-06-01,Restaurants and hotels,1.5,141.1155614642078
+2022-06-01,Transport,0.5,125.9278770780795
+2022-07-01,"Alcoholic beverages, tobacco",1.4,163.1919005382215
+2022-07-01,All goods and services,1.1,143.90425111876473
+2022-07-01,Clothing and footwear,1.1,136.99282880300726
+2022-07-01,Communication,0.5,112.79984475659968
+2022-07-01,Education,1.1,123.63825317993164
+2022-07-01,Food and non-alcoholic beverages,1.0,162.96597230201627
+2022-07-01,"Furnishings, household equipment and routine household maintenance",2.3,149.6989484618909
+2022-07-01,Health,0.7,142.23102925385638
+2022-07-01,"Housing, water, electricity, gas and other fuels",0.7,117.6316575166898
+2022-07-01,Miscellaneous goods and services,2.0,149.77508231221915
+2022-07-01,Recreation and culture,1.7,130.01893778029972
+2022-07-01,Restaurants and hotels,1.5,143.23229488617088
+2022-07-01,Transport,0.9,127.06122797178222
+2022-08-01,"Alcoholic beverages, tobacco",1.4,165.47658714575658
+2022-08-01,All goods and services,1.4,145.91891063442745
+2022-08-01,Clothing and footwear,1.9,139.59569255026437
+2022-08-01,Communication,1.2,114.15344289367889
+2022-08-01,Education,0.7,124.50372095219116
+2022-08-01,Food and non-alcoholic beverages,1.0,164.59563202503642
+2022-08-01,"Furnishings, household equipment and routine household maintenance",1.6,152.09413163728115
+2022-08-01,Health,1.1,143.79557057564878
+2022-08-01,"Housing, water, electricity, gas and other fuels",2.7,120.80771226964042
+2022-08-01,Miscellaneous goods and services,1.7,152.32125871152687
+2022-08-01,Recreation and culture,3.8,134.95965741595114
+2022-08-01,Restaurants and hotels,2.4,146.66986996343897
+2022-08-01,Transport,0.0,127.06122797178222
+2022-09-01,"Alcoholic beverages, tobacco",1.4,167.79325936579718
+2022-09-01,All goods and services,1.8,148.54545102584714
+2022-09-01,Clothing and footwear,1.9,142.2480107087194
+2022-09-01,Communication,0.2,114.38174977946625
+2022-09-01,Education,7.9,134.33951490741424
+2022-09-01,Food and non-alcoholic beverages,1.2,166.57077960933685
+2022-09-01,"Furnishings, household equipment and routine household maintenance",3.3,157.1132379813114
+2022-09-01,Health,1.0,145.23352628140526
+2022-09-01,"Housing, water, electricity, gas and other fuels",4.2,125.88163618496533
+2022-09-01,Miscellaneous goods and services,1.4,154.45375633348823
+2022-09-01,Recreation and culture,1.9,137.5238909068542
+2022-09-01,Restaurants and hotels,0.7,147.69655905318305
+2022-09-01,Transport,0.1,127.18828919975398
+2022-10-01,"Alcoholic beverages, tobacco",1.1,169.63898521882095
+2022-10-01,All goods and services,1.6,150.92217824226069
+2022-10-01,Clothing and footwear,2.1,145.23521893360248
+2022-10-01,Communication,0.2,114.61051327902518
+2022-10-01,Education,0.5,135.0112124819513
+2022-10-01,Food and non-alcoholic beverages,1.4,168.90277052386756
+2022-10-01,"Furnishings, household equipment and routine household maintenance",2.5,161.04106893084418
+2022-10-01,Health,1.2,146.97632859678214
+2022-10-01,"Housing, water, electricity, gas and other fuels",2.5,129.02867708958945
+2022-10-01,Miscellaneous goods and services,1.6,156.92501643482404
+2022-10-01,Recreation and culture,1.9,140.13684483408443
+2022-10-01,Restaurants and hotels,2.2,150.94588335235306
+2022-10-01,Transport,0.3,127.56985406735322
+2022-11-01,"Alcoholic beverages, tobacco",0.8,170.99609710057152
+2022-11-01,All goods and services,1.4,153.03508873765236
+2022-11-01,Clothing and footwear,1.6,147.55898243654013
+2022-11-01,Communication,0.3,114.95434481886224
+2022-11-01,Education,0.4,135.55125733187913
+2022-11-01,Food and non-alcoholic beverages,1.8,171.9430203932972
+2022-11-01,"Furnishings, household equipment and routine household maintenance",1.4,163.295643895876
+2022-11-01,Health,1.2,148.7400445399435
+2022-11-01,"Housing, water, electricity, gas and other fuels",0.6,129.80284915212698
+2022-11-01,Miscellaneous goods and services,2.1,160.22044177995534
+2022-11-01,Recreation and culture,0.5,140.83752905825483
+2022-11-01,Restaurants and hotels,2.7,155.02142220286657
+2022-11-01,Transport,1.5,129.4834018783635
+2022-12-01,"Alcoholic beverages, tobacco",1.3,173.2190463628789
+2022-12-01,All goods and services,1.2,154.87150980250416
+2022-12-01,Clothing and footwear,0.9,148.88701327846897
+2022-12-01,Communication,0.4,115.41416219813769
+2022-12-01,Education,0.1,135.68680858921098
+2022-12-01,Food and non-alcoholic beverages,1.6,174.69410871958993
+2022-12-01,"Furnishings, household equipment and routine household maintenance",2.6,167.54133063716878
+2022-12-01,Health,0.8,149.92996489626307
+2022-12-01,"Housing, water, electricity, gas and other fuels",0.3,130.19225769958337
+2022-12-01,Miscellaneous goods and services,1.8,163.10440973199454
+2022-12-01,Recreation and culture,1.4,142.80925446507038
+2022-12-01,Restaurants and hotels,1.8,157.8118078025182
+2022-12-01,Transport,0.5,130.1308188877553
+2023-01-01,"Alcoholic beverages, tobacco",2.0,176.6834272901365
+2023-01-01,All goods and services,1.1,156.5750964103317
+2023-01-01,Clothing and footwear,0.8,150.07810938469675
+2023-01-01,Communication,0.2,115.64499052253396
+2023-01-01,Education,0.3,136.0938690149786
+2023-01-01,Food and non-alcoholic beverages,1.4,177.1398262416642
+2023-01-01,"Furnishings, household equipment and routine household maintenance",1.1,169.3842852741776
+2023-01-01,Health,1.6,152.32884433460328
+2023-01-01,"Housing, water, electricity, gas and other fuels",0.6,130.97341124578085
+2023-01-01,Miscellaneous goods and services,1.2,165.06166264877848
+2023-01-01,Recreation and culture,0.9,144.094537755256
+2023-01-01,Restaurants and hotels,0.2,158.12743141812322
+2023-01-01,Transport,0.8,131.17186543885734
+2023-02-01,"Alcoholic beverages, tobacco",1.3,178.98031184490827
+2023-02-01,All goods and services,1.3,158.61057266366598
+2023-02-01,Clothing and footwear,0.8,151.27873425977432
+2023-02-01,Communication,0.2,115.87628050357904
+2023-02-01,Education,1.2,137.72699544315833
+2023-02-01,Food and non-alcoholic beverages,1.5,179.79692363528915
+2023-02-01,"Furnishings, household equipment and routine household maintenance",1.3,171.58628098274193
+2023-02-01,Health,1.7,154.9184346882915
+2023-02-01,"Housing, water, electricity, gas and other fuels",1.5,132.93801241446758
+2023-02-01,Miscellaneous goods and services,1.4,167.3725259258614
+2023-02-01,Recreation and culture,-0.5,143.37406506647972
+2023-02-01,Restaurants and hotels,0.7,159.23432343805007
+2023-02-01,Transport,0.5,131.82772476605163
+2023-03-01,"Alcoholic beverages, tobacco",0.9,180.59113465151242
+2023-03-01,All goods and services,0.9,160.03806781763896
+2023-03-01,Clothing and footwear,0.9,152.64024286811227
+2023-03-01,Communication,0.0,115.87628050357904
+2023-03-01,Education,0.3,138.14017642948778
+2023-03-01,Food and non-alcoholic beverages,1.1,181.7746897952773
+2023-03-01,"Furnishings, household equipment and routine household maintenance",1.0,173.30214379256935
+2023-03-01,Health,1.7,157.55204807799245
+2023-03-01,"Housing, water, electricity, gas and other fuels",0.4,133.46976446412543
+2023-03-01,Miscellaneous goods and services,1.4,169.71574128882344
+2023-03-01,Recreation and culture,0.9,144.66443165207804
+2023-03-01,Restaurants and hotels,0.3,159.71202640836418
+2023-03-01,Transport,0.4,132.35503566511585
+2023-04-01,"Alcoholic beverages, tobacco",1.9,184.02236620989115
+2023-04-01,All goods and services,0.9,161.4784104279977
+2023-04-01,Clothing and footwear,0.7,153.708724568189
+2023-04-01,Communication,-1.4,114.25401257652892
+2023-04-01,Education,0.2,138.41645678234678
+2023-04-01,Food and non-alcoholic beverages,0.9,183.4106620034348
+2023-04-01,"Furnishings, household equipment and routine household maintenance",0.8,174.6885609429099
+2023-04-01,Health,1.3,159.60022470300635
+2023-04-01,"Housing, water, electricity, gas and other fuels",0.0,133.46976446412543
+2023-04-01,Miscellaneous goods and services,1.1,171.5826144430005
+2023-04-01,Recreation and culture,-0.3,144.23043835712178
+2023-04-01,Restaurants and hotels,0.7,160.83001059322274
+2023-04-01,Transport,4.2,137.9139471630507
+2023-05-01,"Alcoholic beverages, tobacco",1.4,186.5986793368296
+2023-05-01,All goods and services,0.6,162.44728089056568
+2023-05-01,Clothing and footwear,1.3,155.70693798757546
+2023-05-01,Communication,-1.3,112.76871041303404
+2023-05-01,Education,0.5,139.1085390662585
+2023-05-01,Food and non-alcoholic beverages,0.5,184.32771531345193
+2023-05-01,"Furnishings, household equipment and routine household maintenance",0.5,175.56200374762443
+2023-05-01,Health,1.8,162.47302874766046
+2023-05-01,"Housing, water, electricity, gas and other fuels",0.2,133.73670399305368
+2023-05-01,Miscellaneous goods and services,0.7,172.78369274410147
+2023-05-01,Recreation and culture,0.1,144.3746687954789
+2023-05-01,Restaurants and hotels,0.8,162.11665067796852
+2023-05-01,Transport,0.9,139.15517268751813
+2023-06-01,"Alcoholic beverages, tobacco",1.3,189.02446216820837
+2023-06-01,All goods and services,0.5,163.2595172950185
+2023-06-01,Clothing and footwear,0.7,156.79688655348846
+2023-06-01,Communication,0.9,113.78362880675135
+2023-06-01,Education,0.0,139.1085390662585
+2023-06-01,Food and non-alcoholic beverages,0.1,184.51204302876536
+2023-06-01,"Furnishings, household equipment and routine household maintenance",0.8,176.96649977760543
+2023-06-01,Health,1.9,165.560016293866
+2023-06-01,"Housing, water, electricity, gas and other fuels",0.2,134.0041774010398
+2023-06-01,Miscellaneous goods and services,0.8,174.1659622860543
+2023-06-01,Recreation and culture,0.9,145.6740408146382
+2023-06-01,Restaurants and hotels,1.4,164.3862837874601
+2023-06-01,Transport,0.1,139.29432786020564
+2023-07-01,"Alcoholic beverages, tobacco",1.7,192.23787802506791
+2023-07-01,All goods and services,0.6,164.2390743987886
+2023-07-01,Clothing and footwear,0.7,157.89446475936288
+2023-07-01,Communication,0.7,114.5801142083986
+2023-07-01,Education,0.2,139.386756144391
+2023-07-01,Food and non-alcoholic beverages,0.0,184.51204302876536
+2023-07-01,"Furnishings, household equipment and routine household maintenance",0.7,178.20526527604866
+2023-07-01,Health,1.0,167.21561645680464
+2023-07-01,"Housing, water, electricity, gas and other fuels",1.0,135.3442191750502
+2023-07-01,Miscellaneous goods and services,1.0,175.90762190891485
+2023-07-01,Recreation and culture,3.6,150.91830628396517
+2023-07-01,Restaurants and hotels,0.5,165.20821520639737
+2023-07-01,Transport,0.5,139.99079949950666
+2023-08-01,"Alcoholic beverages, tobacco",0.7,193.58354317124335
+2023-08-01,All goods and services,0.7,165.38874791958008
+2023-08-01,Clothing and footwear,1.0,159.47340940695648
+2023-08-01,Communication,1.1,115.84049546469097
+2023-08-01,Education,0.0,139.386756144391
+2023-08-01,Food and non-alcoholic beverages,0.0,184.51204302876536
+2023-08-01,"Furnishings, household equipment and routine household maintenance",0.3,178.73988107187677
+2023-08-01,Health,0.2,167.55004768971827
+2023-08-01,"Housing, water, electricity, gas and other fuels",3.0,139.4045457503017
+2023-08-01,Miscellaneous goods and services,0.5,176.7871600184594
+2023-08-01,Recreation and culture,-1.4,148.80544999598965
+2023-08-01,Restaurants and hotels,0.4,165.86904806722296
+2023-08-01,Transport,1.1,141.5306982940012
+2023-09-01,"Alcoholic beverages, tobacco",0.4,194.35787734392832
+2023-09-01,All goods and services,0.6,166.38108040709758
+2023-09-01,Clothing and footwear,1.2,161.38709031983998
+2023-09-01,Communication,-0.2,115.60881447376158
+2023-09-01,Education,6.1,147.88934826919885
+2023-09-01,Food and non-alcoholic beverages,0.3,185.06557915785166
+2023-09-01,"Furnishings, household equipment and routine household maintenance",-0.3,178.20366142866112
+2023-09-01,Health,0.5,168.38779792816683
+2023-09-01,"Housing, water, electricity, gas and other fuels",1.0,140.79859120780472
+2023-09-01,Miscellaneous goods and services,0.5,177.67109581855166
+2023-09-01,Recreation and culture,0.6,149.6982826959656
+2023-09-01,Restaurants and hotels,0.2,166.2007861633574
+2023-09-01,Transport,0.2,141.81375969058922
+2023-10-01,"Alcoholic beverages, tobacco",1.6,197.4676033814312
+2023-10-01,All goods and services,0.7,167.54574796994726
+2023-10-01,Clothing and footwear,1.0,163.0009612230384
+2023-10-01,Communication,0.2,115.84003210270912
+2023-10-01,Education,0.4,148.48090566227563
+2023-10-01,Food and non-alcoholic beverages,0.5,185.99090705364088
+2023-10-01,"Furnishings, household equipment and routine household maintenance",-0.1,178.02545776723247
+2023-10-01,Health,0.6,169.39812471573583
+2023-10-01,"Housing, water, electricity, gas and other fuels",1.2,142.48817430229838
+2023-10-01,Miscellaneous goods and services,1.0,179.4478067767372
+2023-10-01,Recreation and culture,2.4,153.29104148066875
+2023-10-01,Restaurants and hotels,1.0,167.862794024991
+2023-10-01,Transport,0.5,142.52282848904215
+2023-11-01,"Alcoholic beverages, tobacco",0.6,198.65240900171978
+2023-11-01,All goods and services,1.0,169.22120544964673
+2023-11-01,Clothing and footwear,1.1,164.79397179649177
+2023-11-01,Communication,-0.3,115.492512006401
+2023-11-01,Education,0.0,148.48090566227563
+2023-11-01,Food and non-alcoholic beverages,0.7,187.29284340301635
+2023-11-01,"Furnishings, household equipment and routine household maintenance",-0.2,177.669406851698
+2023-11-01,Health,0.5,170.2451153393145
+2023-11-01,"Housing, water, electricity, gas and other fuels",3.2,147.04779587997191
+2023-11-01,Miscellaneous goods and services,0.4,180.16559800384414
+2023-11-01,Recreation and culture,0.9,154.67066085399478
+2023-11-01,Restaurants and hotels,0.3,168.36638240706594
+2023-11-01,Transport,0.7,143.52048828846543
+2023-12-01,"Alcoholic beverages, tobacco",0.7,200.04297586473177
+2023-12-01,All goods and services,0.8,170.57497509324392
+2023-12-01,Clothing and footwear,0.6,165.78273562727074
+2023-12-01,Communication,0.1,115.6080045184074
+2023-12-01,Education,0.0,148.48090566227563
+2023-12-01,Food and non-alcoholic beverages,0.9,188.97847899364348
+2023-12-01,"Furnishings, household equipment and routine household maintenance",1.0,179.44610092021497
+2023-12-01,Health,0.9,171.7773213773683
+2023-12-01,"Housing, water, electricity, gas and other fuels",0.8,148.2241782470117
+2023-12-01,Miscellaneous goods and services,1.3,182.50775077789413
+2023-12-01,Recreation and culture,1.0,156.21736746253472
+2023-12-01,Restaurants and hotels,1.2,170.38677899595075
+2023-12-01,Transport,-0.3,143.08992682360005
+2024-01-01,"Alcoholic beverages, tobacco",1.5,203.04362050270274
+2024-01-01,All goods and services,0.8,171.93957489398986
+2024-01-01,Clothing and footwear,0.6,166.77743204103436
+2024-01-01,Communication,-0.6,114.91435649129696
+2024-01-01,Education,1.0,149.9657147188984
+2024-01-01,Food and non-alcoholic beverages,1.1,191.05724226257354
+2024-01-01,"Furnishings, household equipment and routine household maintenance",0.2,179.8049931220554
+2024-01-01,Health,1.1,173.66687191251935
+2024-01-01,"Housing, water, electricity, gas and other fuels",0.6,149.11352331649377
+2024-01-01,Miscellaneous goods and services,1.0,184.33282828567306
+2024-01-01,Recreation and culture,0.4,156.84223693238485
+2024-01-01,Restaurants and hotels,0.2,170.72755255394264
+2024-01-01,Transport,0.9,144.37773616501244
+2024-02-01,"Alcoholic beverages, tobacco",0.8,204.66796946672434
+2024-02-01,All goods and services,1.1,173.83091021782374
+2024-02-01,Clothing and footwear,0.7,167.94487406532156
+2024-02-01,Communication,2.2,117.4424723341055
+2024-02-01,Education,0.1,150.11568043361729
+2024-02-01,Food and non-alcoholic beverages,0.8,192.58570020067413
+2024-02-01,"Furnishings, household equipment and routine household maintenance",0.8,181.24343306703184
+2024-02-01,Health,1.3,175.92454124738208
+2024-02-01,"Housing, water, electricity, gas and other fuels",2.0,152.09579378282365
+2024-02-01,Miscellaneous goods and services,1.0,186.1761565685298
+2024-02-01,Recreation and culture,1.6,159.35171272330302
+2024-02-01,Restaurants and hotels,1.2,172.77628318458994
+2024-02-01,Transport,0.6,145.2440025820025
+2024-03-01,"Alcoholic beverages, tobacco",0.7,206.1006452529914
+2024-03-01,All goods and services,0.7,175.04772658934849
+2024-03-01,Clothing and footwear,0.8,169.28843305784414
+2024-03-01,Communication,0.2,117.67735727877371
+2024-03-01,Education,0.1,150.26579611405086
+2024-03-01,Food and non-alcoholic beverages,0.6,193.74121440187818
+2024-03-01,"Furnishings, household equipment and routine household maintenance",1.0,183.05586739770217
+2024-03-01,Health,0.4,176.6282394123716
+2024-03-01,"Housing, water, electricity, gas and other fuels",1.7,154.68142227713165
+2024-03-01,Miscellaneous goods and services,0.5,187.1070373513724
+2024-03-01,Recreation and culture,-0.3,158.8736575851331
+2024-03-01,Restaurants and hotels,1.2,174.84959858280504
+2024-03-01,Transport,0.0,145.2440025820025
+2024-04-01,"Alcoholic beverages, tobacco",1.2,208.57385299602726
+2024-04-01,All goods and services,0.6,176.0980129488846
+2024-04-01,Clothing and footwear,0.9,170.81202895536472
+2024-04-01,Communication,0.1,117.79503463605248
+2024-04-01,Education,0.0,150.26579611405086
+2024-04-01,Food and non-alcoholic beverages,0.3,194.3224380450838
+2024-04-01,"Furnishings, household equipment and routine household maintenance",-0.1,182.87281153030446
+2024-04-01,Health,0.9,178.21789356708294
+2024-04-01,"Housing, water, electricity, gas and other fuels",0.7,155.76419223307155
+2024-04-01,Miscellaneous goods and services,1.0,188.97810772488614
+2024-04-01,Recreation and culture,5.7,167.9294560674857
+2024-04-01,Restaurants and hotels,0.6,175.89869617430188
+2024-04-01,Transport,-0.1,145.09875857942052
+2024-05-01,"Alcoholic beverages, tobacco",1.1,210.86816537898355
+2024-05-01,All goods and services,0.4,176.80240500068012
+2024-05-01,Clothing and footwear,0.9,172.34933721596298
+2024-05-01,Communication,-0.2,117.55944456678039
+2024-05-01,Education,0.1,150.4160619101649
+2024-05-01,Food and non-alcoholic beverages,-0.2,193.93379316899365
+2024-05-01,"Furnishings, household equipment and routine household maintenance",0.4,183.60430277642567
+2024-05-01,Health,1.5,180.89116197058917
+2024-05-01,"Housing, water, electricity, gas and other fuels",0.9,157.16606996316918
+2024-05-01,Miscellaneous goods and services,0.8,190.48993258668523
+2024-05-01,Recreation and culture,1.1,169.77668008422802
+2024-05-01,Restaurants and hotels,1.3,178.18537922456778
+2024-05-01,Transport,0.3,145.53405485515876
+2024-06-01,"Alcoholic beverages, tobacco",0.7,212.34424253663641
+2024-06-01,All goods and services,0.4,177.50961462068284
+2024-06-01,Clothing and footwear,0.9,173.90048125090664
+2024-06-01,Communication,0.3,117.9121229004807
+2024-06-01,Education,0.1,150.56647797207506
+2024-06-01,Food and non-alcoholic beverages,0.0,193.93379316899365
+2024-06-01,"Furnishings, household equipment and routine household maintenance",0.3,184.15511568475495
+2024-06-01,Health,0.8,182.33829126635388
+2024-06-01,"Housing, water, electricity, gas and other fuels",0.2,157.4804021030955
+2024-06-01,Miscellaneous goods and services,0.7,191.82336211479202
+2024-06-01,Recreation and culture,2.2,173.51176704608105
+2024-06-01,Restaurants and hotels,1.0,179.96723301681345
+2024-06-01,Transport,0.4,146.11619107457938
+2024-07-01,"Alcoholic beverages, tobacco",2.3,217.22816011497903
+2024-07-01,All goods and services,0.7,178.7521819230276
+2024-07-01,Clothing and footwear,0.8,175.2916851009139
+2024-07-01,Communication,7.6,126.87344424091724
+2024-07-01,Education,0.1,150.71704445004713
+2024-07-01,Food and non-alcoholic beverages,0.1,194.1277269621626
+2024-07-01,"Furnishings, household equipment and routine household maintenance",0.2,184.52342591612444
+2024-07-01,Health,0.8,183.79699759648472
+2024-07-01,"Housing, water, electricity, gas and other fuels",0.8,158.7402453199203
+2024-07-01,Miscellaneous goods and services,0.7,193.16612564959553
+2024-07-01,Recreation and culture,1.6,176.28795531881835
+2024-07-01,Restaurants and hotels,1.1,181.94687257999837
+2024-07-01,Transport,0.5,146.84677202995226
+2024-08-01,"Alcoholic beverages, tobacco",0.7,218.74875723578384
+2024-08-01,All goods and services,0.6,179.82469501456578
+2024-08-01,Clothing and footwear,0.8,176.6940185817212
+2024-08-01,Communication,2.3,129.79153345845833
+2024-08-01,Education,0.3,151.16919558339725
+2024-08-01,Food and non-alcoholic beverages,0.0,194.1277269621626
+2024-08-01,"Furnishings, household equipment and routine household maintenance",0.6,185.6305664716212
+2024-08-01,Health,0.2,184.1645915916777
+2024-08-01,"Housing, water, electricity, gas and other fuels",1.2,160.64512826375932
+2024-08-01,Miscellaneous goods and services,0.5,194.13195627784347
+2024-08-01,Recreation and culture,2.3,180.34257829115114
+2024-08-01,Restaurants and hotels,-0.1,181.76492570741837
+2024-08-01,Transport,1.3,148.75578006634163
+2024-09-01,"Alcoholic beverages, tobacco",0.5,219.84250102196273
+2024-09-01,All goods and services,0.4,180.54399379462401
+2024-09-01,Clothing and footwear,0.9,178.28426474895667
+2024-09-01,Communication,0.2,130.05111652537525
+2024-09-01,Education,6.3,160.69285490515125
+2024-09-01,Food and non-alcoholic beverages,-0.1,193.93359923520043
+2024-09-01,"Furnishings, household equipment and routine household maintenance",0.3,186.18745817103604
+2024-09-01,Health,0.2,184.53292077486103
+2024-09-01,"Housing, water, electricity, gas and other fuels",1.3,162.73351493118818
+2024-09-01,Miscellaneous goods and services,0.3,194.714352146677
+2024-09-01,Recreation and culture,-1.7,177.27675446020157
+2024-09-01,Restaurants and hotels,0.1,181.9466906331258
+2024-09-01,Transport,0.3,149.20204740654063
+2024-10-01,"Alcoholic beverages, tobacco",0.6,221.16155602809448
+2024-10-01,All goods and services,0.9,182.16888973877562
+2024-10-01,Clothing and footwear,0.9,179.88882313169725
+2024-10-01,Communication,2.8,133.69254778808573
+2024-10-01,Education,0.1,160.85354776005641
+2024-10-01,Food and non-alcoholic beverages,0.3,194.51540003290603
+2024-10-01,"Furnishings, household equipment and routine household maintenance",0.5,187.1183954618912
+2024-10-01,Health,0.6,185.6401182995102
+2024-10-01,"Housing, water, electricity, gas and other fuels",1.8,165.66271819994955
+2024-10-01,Miscellaneous goods and services,0.6,195.88263825955704
+2024-10-01,Recreation and culture,2.9,182.41778033954742
+2024-10-01,Restaurants and hotels,0.5,182.85642408629138
+2024-10-01,Transport,1.1,150.84326992801257
+2024-11-01,"Alcoholic beverages, tobacco",0.6,222.48852536426304
+2024-11-01,All goods and services,0.9,183.8084097464246
+2024-11-01,Clothing and footwear,0.9,181.5078225398825
+2024-11-01,Communication,0.4,134.22731797923808
+2024-11-01,Education,0.0,160.85354776005641
+2024-11-01,Food and non-alcoholic beverages,1.2,196.8495848333009
+2024-11-01,"Furnishings, household equipment and routine household maintenance",0.1,187.30551385735305
+2024-11-01,Health,1.0,187.4965194825053
+2024-11-01,"Housing, water, electricity, gas and other fuels",1.1,167.485008100149
+2024-11-01,Miscellaneous goods and services,1.0,197.84146464215263
+2024-11-01,Recreation and culture,0.6,183.51228702158468
+2024-11-01,Restaurants and hotels,0.9,184.50213190306798
+2024-11-01,Transport,0.4,151.44664300772465
+2024-12-01,"Alcoholic beverages, tobacco",0.7,224.04594504181284
+2024-12-01,All goods and services,0.9,185.4626854341424
+2024-12-01,Clothing and footwear,0.7,182.77837729766168
+2024-12-01,Communication,0.6,135.0326818871135
+2024-12-01,Education,0.0,160.85354776005641
+2024-12-01,Food and non-alcoholic beverages,1.1,199.01493026646716
+2024-12-01,"Furnishings, household equipment and routine household maintenance",0.4,188.0547359127825
+2024-12-01,Health,0.8,188.99649163836534
+2024-12-01,"Housing, water, electricity, gas and other fuels",1.1,169.32734318925063
+2024-12-01,Miscellaneous goods and services,1.0,199.81987928857416
+2024-12-01,Recreation and culture,1.6,186.44848361393005
+2024-12-01,Restaurants and hotels,2.0,188.19217454112936
+2024-12-01,Transport,0.3,151.9009829367478
+2025-01-01,"Alcoholic beverages, tobacco",1.3,226.95854232735638
+2025-01-01,All goods and services,1.1,187.50277497391795
+2025-01-01,Clothing and footwear,0.7,184.05782593874528
+2025-01-01,Communication,0.0,135.0326818871135
+2025-01-01,Education,0.1,161.01440130781643
+2025-01-01,Food and non-alcoholic beverages,1.4,201.8011392901977
+2025-01-01,"Furnishings, household equipment and routine household maintenance",0.6,189.18306432825918
+2025-01-01,Health,1.8,192.3984284878559
+2025-01-01,"Housing, water, electricity, gas and other fuels",1.4,171.69792599390013
+2025-01-01,Miscellaneous goods and services,0.6,201.01879856430557
+2025-01-01,Recreation and culture,0.4,187.19427754838577
+2025-01-01,Restaurants and hotels,0.6,189.3213275883761
+2025-01-01,Transport,0.5,152.66048785143153
+2025-02-01,"Alcoholic beverages, tobacco",1.9,231.27075463157615
+2025-02-01,All goods and services,1.5,190.3153165985267
+2025-02-01,Clothing and footwear,1.0,185.89840419813274
+2025-02-01,Communication,0.5,135.70784529654907
+2025-02-01,Education,0.3,161.49744451173987
+2025-02-01,Food and non-alcoholic beverages,1.5,204.82815637955065
+2025-02-01,"Furnishings, household equipment and routine household maintenance",0.7,190.50734577855698
+2025-02-01,Health,1.9,196.05399862912515
+2025-02-01,"Housing, water, electricity, gas and other fuels",3.0,176.84886377371714
+2025-02-01,Miscellaneous goods and services,1.1,203.2300053485129
+2025-02-01,Recreation and culture,2.7,192.24852304219218
+2025-02-01,Restaurants and hotels,1.1,191.40386219184825
+2025-02-01,Transport,0.7,153.72911126639153
+2025-03-01,"Alcoholic beverages, tobacco",0.7,232.88964991399718
+2025-03-01,All goods and services,1.3,192.78941571430752
+2025-03-01,Clothing and footwear,0.8,187.38559143171778
+2025-03-01,Communication,0.0,135.70784529654907
+2025-03-01,Education,0.3,161.98193684527507
+2025-03-01,Food and non-alcoholic beverages,1.6,208.10540688162345
+2025-03-01,"Furnishings, household equipment and routine household maintenance",0.8,192.03140454478543
+2025-03-01,Health,1.7,199.38691660582026
+2025-03-01,"Housing, water, electricity, gas and other fuels",1.4,179.32474786654916
+2025-03-01,Miscellaneous goods and services,0.9,205.05907539664952
+2025-03-01,Recreation and culture,1.6,195.32449941086725
+2025-03-01,Restaurants and hotels,1.6,194.4663239869178
+2025-03-01,Transport,0.5,154.49775682272346
+2025-04-01,"Alcoholic beverages, tobacco",0.9,234.98565676322315
+2025-04-01,All goods and services,1.2,195.10288870287923
+2025-04-01,Clothing and footwear,1.0,189.25944734603496
+2025-04-01,Communication,1.9,138.2862943571835
+2025-04-01,Education,0.1,162.14391878212032
+2025-04-01,Food and non-alcoholic beverages,1.1,210.39456635732128
+2025-04-01,"Furnishings, household equipment and routine household maintenance",0.3,192.60749875841975
+2025-04-01,Health,2.6,204.5709764375716
+2025-04-01,"Housing, water, electricity, gas and other fuels",0.6,180.40069635374846
+2025-04-01,Miscellaneous goods and services,2.3,209.77543413077245
+2025-04-01,Recreation and culture,0.5,196.30112190792158
+2025-04-01,Restaurants and hotels,1.9,198.16118414266924
+2025-04-01,Transport,0.5,155.27024560683708
+2025-05-01,"Alcoholic beverages, tobacco",0.4,235.92559939027603
+2025-05-01,All goods and services,0.9,196.85881470120512
+2025-05-01,Clothing and footwear,0.8,190.77352292480322
+2025-05-01,Communication,0.0,138.2862943571835
+2025-05-01,Education,0.3,162.63035053846667
+2025-05-01,Food and non-alcoholic beverages,0.9,212.28811745453714
+2025-05-01,"Furnishings, household equipment and routine household maintenance",0.4,193.37792875345343
+2025-05-01,Health,2.1,208.8669669427606
+2025-05-01,"Housing, water, electricity, gas and other fuels",0.8,181.84390192457846
+2025-05-01,Miscellaneous goods and services,0.9,211.66341303794937
+2025-05-01,Recreation and culture,1.3,198.85303649272453
+2025-05-01,Restaurants and hotels,1.1,200.3409571682386
+2025-05-01,Transport,0.6,156.2018670804781
+2025-06-01,"Alcoholic beverages, tobacco",0.4,236.86930178783712
+2025-06-01,All goods and services,0.8,198.43368521881476
+2025-06-01,Clothing and footwear,0.7,192.10893758527683
+2025-06-01,Communication,-0.5,137.59486288539756
+2025-06-01,Education,0.2,162.9556112395436
+2025-06-01,Food and non-alcoholic beverages,0.9,214.19871051162795
+2025-06-01,"Furnishings, household equipment and routine household maintenance",1.0,195.31170804098795
+2025-06-01,Health,1.2,211.37337054607372
+2025-06-01,"Housing, water, electricity, gas and other fuels",0.6,182.93496533612594
+2025-06-01,Miscellaneous goods and services,0.8,213.35672034225297
+2025-06-01,Recreation and culture,1.2,201.23927293063724
+2025-06-01,Restaurants and hotels,1.6,203.5464124829304
+2025-06-01,Transport,1.5,158.54489508668524
+2025-07-01,"Alcoholic beverages, tobacco",1.3,239.94860271107896
+2025-07-01,All goods and services,0.7,199.82272101534647
+2025-07-01,Clothing and footwear,0.6,193.2615912107885
+2025-07-01,Communication,1.4,139.52119096579315
+2025-07-01,Education,0.3,163.44447807326222
+2025-07-01,Food and non-alcoholic beverages,0.7,215.69810148520935
+2025-07-01,"Furnishings, household equipment and routine household maintenance",0.3,195.8976431651109
+2025-07-01,Health,0.5,212.43023739880408
+2025-07-01,"Housing, water, electricity, gas and other fuels",0.5,183.84964016280657
+2025-07-01,Miscellaneous goods and services,0.5,214.42350394396422
+2025-07-01,Recreation and culture,1.5,204.25786202459676
+2025-07-01,Restaurants and hotels,0.4,204.36059813286215
+2025-07-01,Transport,0.9,159.9717991424654
+2025-08-01,"Alcoholic beverages, tobacco",1.0,242.34808873818974
+2025-08-01,All goods and services,1.0,201.82094822549993
+2025-08-01,Clothing and footwear,1.0,195.1942071228964
+2025-08-01,Communication,-0.2,139.24214858386154
+2025-08-01,Education,0.0,163.44447807326222
+2025-08-01,Food and non-alcoholic beverages,0.5,216.77659199263536
+2025-08-01,"Furnishings, household equipment and routine household maintenance",0.2,196.28943845144113
+2025-08-01,Health,0.9,214.34210953539326
+2025-08-01,"Housing, water, electricity, gas and other fuels",2.9,189.18127972752794
+2025-08-01,Miscellaneous goods and services,0.9,216.3533154794599
+2025-08-01,Recreation and culture,0.2,204.66637774864597
+2025-08-01,Restaurants and hotels,0.6,205.58676172165931
+2025-08-01,Transport,1.7,162.69131972788728
+2025-09-01,"Alcoholic beverages, tobacco",1.1,245.0139177143098
+2025-09-01,All goods and services,1.1,204.04097865598038
+2025-09-01,Clothing and footwear,1.1,197.34134340124822
+2025-09-01,Communication,0.1,139.3813907324454
+2025-09-01,Education,6.1,173.4145912357312
+2025-09-01,Food and non-alcoholic beverages,0.8,218.51080472857643
+2025-09-01,"Furnishings, household equipment and routine household maintenance",1.0,198.25233283595554
+2025-09-01,Health,0.7,215.84250430214104
+2025-09-01,"Housing, water, electricity, gas and other fuels",1.1,191.26227380453074
+2025-09-01,Miscellaneous goods and services,0.9,218.30049531877503
+2025-09-01,Recreation and culture,1.2,207.12237428162973
+2025-09-01,Restaurants and hotels,0.9,207.43704257715422
+2025-09-01,Transport,2.2,166.2705287619008
+2025-10-01,"Alcoholic beverages, tobacco",0.6,246.48400122059567
+2025-10-01,All goods and services,0.5,205.06118354926025
+2025-10-01,Clothing and footwear,0.8,198.9200741484582
+2025-10-01,Communication,0.1,139.52077212317784
+2025-10-01,Education,0.6,174.45507878314558
+2025-10-01,Food and non-alcoholic beverages,1.1,220.91442358059075
+2025-10-01,"Furnishings, household equipment and routine household maintenance",0.6,199.4418468329713
+2025-10-01,Health,1.5,219.0801418666731
+2025-10-01,"Housing, water, electricity, gas and other fuels",-3.5,184.56809422137215
+2025-10-01,Miscellaneous goods and services,1.1,220.70180076728155
+2025-10-01,Recreation and culture,0.9,208.98647565016435
+2025-10-01,Restaurants and hotels,1.9,211.3783463861201
+2025-10-01,Transport,1.9,169.4296688083769
+2025-11-01,"Alcoholic beverages, tobacco",0.9,248.702357231581
+2025-11-01,All goods and services,0.8,206.70167301765434
+2025-11-01,Clothing and footwear,1.0,200.90927488994276
+2025-11-01,Communication,0.7,140.49741752804005
+2025-11-01,Education,0.0,174.45507878314558
+2025-11-01,Food and non-alcoholic beverages,1.1,223.34448223997722
+2025-11-01,"Furnishings, household equipment and routine household maintenance",0.7,200.83793976080204
+2025-11-01,Health,0.5,220.17554257600645
+2025-11-01,"Housing, water, electricity, gas and other fuels",-0.3,184.01438993870804
+2025-11-01,Miscellaneous goods and services,1.1,223.12952057572159
+2025-11-01,Recreation and culture,1.3,211.70329983361648
+2025-11-01,Restaurants and hotels,1.0,213.49212984998132
+2025-11-01,Transport,0.7,170.61567649003553
+2025-12-01,"Alcoholic beverages, tobacco",0.7,250.44327373220204
+2025-12-01,All goods and services,0.9,208.5619880748132
+2025-12-01,Clothing and footwear,0.7,202.31563981417233
+2025-12-01,Communication,-0.3,140.07592527545594
+2025-12-01,Education,0.0,174.45507878314558
+2025-12-01,Food and non-alcoholic beverages,1.2,226.02461602685696
+2025-12-01,"Furnishings, household equipment and routine household maintenance",0.8,202.44464327888844
+2025-12-01,Health,0.4,221.05624474631048
+2025-12-01,"Housing, water, electricity, gas and other fuels",0.6,185.1184762783403
+2025-12-01,Miscellaneous goods and services,1.2,225.80707482263028
+2025-12-01,Recreation and culture,2.0,215.93736583028883
+2025-12-01,Restaurants and hotels,0.3,214.13260623953124
+2025-12-01,Transport,0.4,171.29813919599567
+2026-01-01,"Alcoholic beverages, tobacco",0.9,252.69726319579183
+2026-01-01,All goods and services,1.0,210.64760795556134
+2026-01-01,Clothing and footwear,0.7,203.73184929287152
+2026-01-01,Communication,2.2,143.157595631516
+2026-01-01,Education,0.3,174.97844401949502
+2026-01-01,Food and non-alcoholic beverages,0.8,227.83281295507183
+2026-01-01,"Furnishings, household equipment and routine household maintenance",1.6,205.68375757135064
+2026-01-01,Health,1.9,225.25631339649036
+2026-01-01,"Housing, water, electricity, gas and other fuels",0.5,186.04406865973195
+2026-01-01,Insurance and financial services,4.5,
+2026-01-01,Miscellaneous goods and services,,
+2026-01-01,"Personal care, social protection and other goods and services",2.1,
+2026-01-01,Recreation and culture,0.4,216.80111529360997
+2026-01-01,Restaurants and hotels,1.2,216.7021975144056
+2026-01-01,Transport,0.3,171.81203361358365
+2026-02-01,"Alcoholic beverages, tobacco",4.1,263.0578509868193
+2026-02-01,All goods and services,1.1,212.9647316430725
+2026-02-01,Clothing and footwear,0.8,205.3617040872145
+2026-02-01,Communication,0.2,143.443910822779
+2026-02-01,Education,0.0,174.97844401949502
+2026-02-01,Food and non-alcoholic beverages,1.2,230.5668067105327
+2026-02-01,"Furnishings, household equipment and routine household maintenance",0.8,207.32922763192144
+2026-02-01,Health,1.1,227.7341328438517
+2026-02-01,"Housing, water, electricity, gas and other fuels",1.6,189.02077375828767
+2026-02-01,Insurance and financial services,0.0,
+2026-02-01,Miscellaneous goods and services,,
+2026-02-01,"Personal care, social protection and other goods and services",1.4,
+2026-02-01,Recreation and culture,1.8,220.70353536889496
+2026-02-01,Restaurants and hotels,0.7,218.21911289700643
+2026-02-01,Transport,0.2,172.15565768081083
+2026-03-01,"Alcoholic beverages, tobacco",0.5,264.37314024175333
+2026-03-01,All goods and services,0.6,214.24252003293094
+2026-03-01,Clothing and footwear,0.8,207.0045977199122
+2026-03-01,Communication,0.2,143.73079864442457
+2026-03-01,Education,0.4,175.678357795573
+2026-03-01,Food and non-alcoholic beverages,0.7,232.18077435750638
+2026-03-01,"Furnishings, household equipment and routine household maintenance",0.3,207.9512153148172
+2026-03-01,Health,1.5,231.15014483650947
+2026-03-01,"Housing, water, electricity, gas and other fuels",0.1,189.20979453204595
+2026-03-01,Insurance and financial services,-0.6,
+2026-03-01,Miscellaneous goods and services,,
+2026-03-01,"Personal care, social protection and other goods and services",1.0,
+2026-03-01,Recreation and culture,0.3,221.3656459750016
+2026-03-01,Restaurants and hotels,0.6,219.52842757438847
+2026-03-01,Transport,0.3,172.67212465385325
+2026-04-01,"Alcoholic beverages, tobacco",0.8,266.48812536368735
+2026-04-01,All goods and services,0.8,215.9564601931944
+2026-04-01,Clothing and footwear,0.8,208.6606345016715
+2026-04-01,Communication,0.8,144.88064503357998
+2026-04-01,Education,0.4,176.3810712267553
+2026-04-01,Food and non-alcoholic beverages,0.7,233.80603977800894
+2026-04-01,"Furnishings, household equipment and routine household maintenance",0.4,208.7830201760765
+2026-04-01,Health,1.5,234.61739700905707
+2026-04-01,"Housing, water, electricity, gas and other fuels",0.3,189.77742391564206
+2026-04-01,Insurance and financial services,-0.4,
+2026-04-01,Miscellaneous goods and services,,
+2026-04-01,"Personal care, social protection and other goods and services",1.2,
+2026-04-01,Recreation and culture,0.6,222.69383985085162
+2026-04-01,Restaurants and hotels,1.1,221.9432402777067
+2026-04-01,Transport,1.6,175.4348786483149
+2026-05-01,"Alcoholic beverages, tobacco",0.5,267.82056599050577
+2026-05-01,All goods and services,0.7,217.46815541454674
+2026-05-01,Clothing and footwear,1.0,210.74724084668821
+2026-05-01,Communication,0.1,145.02552567861355
+2026-05-01,Education,0.2,176.73383336920878
+2026-05-01,Food and non-alcoholic beverages,0.4,234.74126393712095
+2026-05-01,"Furnishings, household equipment and routine household maintenance",0.3,209.40936923660468
+2026-05-01,Health,1.3,237.6674231701748
+2026-05-01,"Housing, water, electricity, gas and other fuels",1.0,191.67519815479847
+2026-05-01,Insurance and financial services,-0.4,
+2026-05-01,Miscellaneous goods and services,,
+2026-05-01,"Personal care, social protection and other goods and services",0.8,
+2026-05-01,Recreation and culture,2.8,228.92926736667545
+2026-05-01,Restaurants and hotels,0.7,223.49684295965062
+2026-05-01,Transport,0.6,176.48748792020479
+2026-06-01,"Alcoholic beverages, tobacco",0.5,269.15966882045825
+2026-06-01,All goods and services,0.8,219.20790065786312
+2026-06-01,Clothing and footwear,1.0,212.85471325515508
+2026-06-01,Communication,1.5,147.20090856379275
+2026-06-01,Education,0.2,177.0873010359472
+2026-06-01,Food and non-alcoholic beverages,0.6,236.1497115207437
+2026-06-01,"Furnishings, household equipment and routine household maintenance",0.8,211.08464419049753
+2026-06-01,Health,1.1,240.28176482504668
+2026-06-01,"Housing, water, electricity, gas and other fuels",0.1,191.86687335295323
+2026-06-01,Insurance and financial services,0.3,
+2026-06-01,Miscellaneous goods and services,,
+2026-06-01,"Personal care, social protection and other goods and services",1.5,
+2026-06-01,Recreation and culture,3.2,236.2550039224091
+2026-06-01,Restaurants and hotels,1.1,225.9553082322068
+2026-06-01,Transport,0.6,177.546412847726
+2026-07-01,"Alcoholic beverages, tobacco",0.7,271.04378650220144
+2026-07-01,All goods and services,0.6,220.5231480618103
+2026-07-01,Clothing and footwear,0.6,214.131841534686
+2026-07-01,Communication,0.2,147.49531038092033
+2026-07-01,Education,0.0,177.0873010359472
+2026-07-01,Food and non-alcoholic beverages,0.4,237.09431036682665
+2026-07-01,"Furnishings, household equipment and routine household maintenance",0.7,212.56223669983098
+2026-07-01,Health,1.3,243.40542776777227
+2026-07-01,"Housing, water, electricity, gas and other fuels",1.0,193.78554208648276
+2026-07-01,Insurance and financial services,-0.4,
+2026-07-01,Miscellaneous goods and services,,
+2026-07-01,"Personal care, social protection and other goods and services",0.6,
+2026-07-01,Recreation and culture,0.9,238.38129895771073
+2026-07-01,Restaurants and hotels,0.3,226.63317415690338
+2026-07-01,Transport,0.6,178.61169132481237
+2026-08-01,"Alcoholic beverages, tobacco",2.1,276.73570601874763
+2026-08-01,All goods and services,0.6,221.84628695018117
+2026-08-01,Clothing and footwear,0.6,215.4166325838941
+2026-08-01,Communication,0.9,148.8227681743486
+2026-08-01,Education,1.0,178.8581740463067
+2026-08-01,Food and non-alcoholic beverages,-0.2,236.620121746093
+2026-08-01,"Furnishings, household equipment and routine household maintenance",0.9,214.47529683012942
+2026-08-01,Health,1.3,246.5696983287533
+2026-08-01,"Housing, water, electricity, gas and other fuels",3.5,200.56803605950964
+2026-08-01,Insurance and financial services,0.0,
+2026-08-01,Miscellaneous goods and services,,
+2026-08-01,"Personal care, social protection and other goods and services",0.7,
+2026-08-01,Recreation and culture,0.0,238.38129895771073
+2026-08-01,Restaurants and hotels,0.2,227.08644050521718
+2026-08-01,Transport,-0.6,177.5400211768635
+2026-09-01,"Alcoholic beverages, tobacco",1.1,279.7797987849538
+2026-09-01,All goods and services,0.6,223.17736467188226
+2026-09-01,Clothing and footwear,1.4,218.43246544006863
+2026-09-01,Communication,0.2,149.1204137106973
+2026-09-01,Education,4.7,187.2645082264831
+2026-09-01,Food and non-alcoholic beverages,-0.1,236.3835016243469
+2026-09-01,"Furnishings, household equipment and routine household maintenance",0.7,215.97662390794034
+2026-09-01,Health,1.3,249.77510440702707
+2026-09-01,"Housing, water, electricity, gas and other fuels",1.1,202.77428445616422
+2026-09-01,Insurance and financial services,0.2,
+2026-09-01,Miscellaneous goods and services,,
+2026-09-01,"Personal care, social protection and other goods and services",0.4,
+2026-09-01,Recreation and culture,1.1,241.0034932462455
+2026-09-01,Restaurants and hotels,1.1,229.58439135077455
+2026-09-01,Transport,0.6,178.60526130392466
+2026-10-01,"Alcoholic beverages, tobacco",0.6,281.45847757766353
+2026-10-01,All goods and services,0.5,224.29325149524163
+2026-10-01,Clothing and footwear,1.0,220.61679009446934
+2026-10-01,Communication,0.3,149.5677749518294
+2026-10-01,Education,0.2,187.63903724293604
+2026-10-01,Food and non-alcoholic beverages,0.2,236.8562686275956
+2026-10-01,"Furnishings, household equipment and routine household maintenance",0.2,216.40857715575618
+2026-10-01,Health,0.7,251.5235301378762
+2026-10-01,"Housing, water, electricity, gas and other fuels",0.9,204.5992530162697
+2026-10-01,Insurance and financial services,0.0,
+2026-10-01,Miscellaneous goods and services,,
+2026-10-01,"Personal care, social protection and other goods and services",0.6,
+2026-10-01,Recreation and culture,1.0,243.413528178708
+2026-10-01,Restaurants and hotels,0.2,230.0435601334761
+2026-10-01,Transport,0.4,179.31968234914038
+2026-11-01,"Alcoholic beverages, tobacco",0.9,283.9916038758625
+2026-11-01,All goods and services,0.8,226.0875975072036
+2026-11-01,Clothing and footwear,0.9,222.60234120531953
+2026-11-01,Communication,0.2,149.86691050173303
+2026-11-01,Education,0.2,188.01431531742193
+2026-11-01,Food and non-alcoholic beverages,0.4,237.80369370210596
+2026-11-01,"Furnishings, household equipment and routine household maintenance",1.1,218.7890715044695
+2026-11-01,Health,1.1,254.2902889693928
+2026-11-01,"Housing, water, electricity, gas and other fuels",2.4,209.5096350886602
+2026-11-01,Insurance and financial services,-0.6,
+2026-11-01,Miscellaneous goods and services,,
+2026-11-01,"Personal care, social protection and other goods and services",0.6,
+2026-11-01,Recreation and culture,0.3,244.14376876324408
+2026-11-01,Restaurants and hotels,0.8,231.88390861454388
+2026-11-01,Transport,0.9,180.93355949028262

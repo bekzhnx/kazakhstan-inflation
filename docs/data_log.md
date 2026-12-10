@@ -1,0 +1,164 @@
+# Data cleaning log
+
+- Window 2018-01 through 2026-11. Exclude incomplete later months. Raw files remain unchanged.
+
+### NBK
+
+- NBK 2023-07-31 missing ['CNY', 'EUR', 'RUB', 'USD']. на выбранную дату информации нет. Leave unavailable quotes blank.
+- NBK 2023-08-07 missing ['CNY', 'EUR', 'RUB', 'USD']. на выбранную дату информации нет. Leave unavailable quotes blank.
+- NBK 2023-08-14 missing ['CNY', 'EUR', 'RUB', 'USD']. на выбранную дату информации нет. Leave unavailable quotes blank.
+- NBK 2023-08-21 missing ['CNY', 'EUR', 'RUB', 'USD']. на выбранную дату информации нет. Leave unavailable quotes blank.
+- NBK 2023-08-28 missing ['CNY', 'EUR', 'RUB', 'USD']. на выбранную дату информации нет. Leave unavailable quotes blank.
+- Checked 467 files. 0 empty, malformed, wrong-date, error-page or invalid quote files. Divided each requested price by quant. Counts by quant {1: 1848}.
+- NBK found 0 repeated complete four-rate sets. Retain distinct Mondays even when holiday quotes repeat. Monday files alone cannot establish holiday causes.
+- USD range 318.31 to 547.57 KZT. 1 unchanged consecutive Mondays. 0 moves above 20% in magnitude retained for review.
+- USD matched the previous Monday on 2024-04-08.
+- EUR range 383.51 to 642.63 KZT. 0 unchanged consecutive Mondays. 0 moves above 20% in magnitude retained for review.
+- RUB range 4.16 to 8.83 KZT. 17 unchanged consecutive Mondays. 1 moves above 20% in magnitude retained for review.
+- RUB matched the previous Monday on 2018-03-05, 2018-06-11, 2019-07-08, 2019-11-18, 2020-01-27, 2020-02-17, 2020-08-31, 2020-11-16, 2021-05-10, 2022-09-12, 2023-06-19, 2024-04-08, 2024-04-22, 2024-07-22, 2024-09-02, 2026-02-16, 2026-10-12.
+- RUB 2022-03-07 moved -26.50%. Positive finite quotes retained.
+- CNY range 50.35 to 80.71 KZT. 5 unchanged consecutive Mondays. 0 moves above 20% in magnitude retained for review.
+- CNY matched the previous Monday on 2019-04-22, 2020-03-30, 2023-02-27, 2026-05-11, 2026-10-26.
+- Excluded 1 out-of-window Mondays. 0 scheduled files absent [].
+- 2023-07 has 5 scheduled Mondays. Available counts {'USD': 4, 'EUR': 4, 'RUB': 4, 'CNY': 4}. Average available quotes only.
+- 2023-08 has 4 scheduled Mondays. Available counts {'USD': 0, 'EUR': 0, 'RUB': 0, 'CNY': 0}. Average available quotes only.
+- Averaged 466 scheduled Mondays into 107 months. Positive USD change means a weaker tenge. No filling or changes across gaps.
+
+### Brent
+
+- DCOILBRENTEU.csv contains 2331 rows. DCOILBRENTEU is daily USD per barrel according to [FRED](https://fred.stlouisfed.org/series/DCOILBRENTEU).
+- 2018-01-02 through 2026-12-08. 0 invalid dates, 0 duplicate dates, 0 duplicate rows, 66 blanks, 0 nonnumeric entries, 0 infinite values. Observed range 9.12 to 138.21.
+- Excluded 6 out-of-window rows. Missing weekdays include possible holidays and absent dates. Weekend gaps are counted separately. No forward filling.
+- Across the window 67 weekdays lack prices, including 1 dates absent from the CSV.
+- Brent 2018-01 averaged 22 prices. Missing 9 calendar days, including 8 weekends and 1 weekdays (1 absent rows). Missing weekdays 01.
+- Brent 2018-02 averaged 20 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2018-03 averaged 21 prices. Missing 10 calendar days, including 9 weekends and 1 weekdays (0 absent rows). Missing weekdays 30.
+- Brent 2018-04 averaged 20 prices. Missing 10 calendar days, including 9 weekends and 1 weekdays (0 absent rows). Missing weekdays 02.
+- Brent 2018-05 averaged 21 prices. Missing 10 calendar days, including 8 weekends and 2 weekdays (0 absent rows). Missing weekdays 07, 28.
+- Brent 2018-06 averaged 21 prices. Missing 9 calendar days, including 9 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2018-07 averaged 22 prices. Missing 9 calendar days, including 9 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2018-08 averaged 23 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2018-09 averaged 20 prices. Missing 10 calendar days, including 10 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2018-10 averaged 23 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2018-11 averaged 22 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2018-12 averaged 17 prices. Missing 14 calendar days, including 10 weekends and 4 weekdays (0 absent rows). Missing weekdays 24, 25, 26, 31.
+- Brent 2019-01 averaged 22 prices. Missing 9 calendar days, including 8 weekends and 1 weekdays (0 absent rows). Missing weekdays 01.
+- Brent 2019-02 averaged 20 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2019-03 averaged 21 prices. Missing 10 calendar days, including 10 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2019-04 averaged 21 prices. Missing 9 calendar days, including 8 weekends and 1 weekdays (0 absent rows). Missing weekdays 19.
+- Brent 2019-05 averaged 22 prices. Missing 9 calendar days, including 8 weekends and 1 weekdays (0 absent rows). Missing weekdays 27.
+- Brent 2019-06 averaged 20 prices. Missing 10 calendar days, including 10 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2019-07 averaged 23 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2019-08 averaged 22 prices. Missing 9 calendar days, including 9 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2019-09 averaged 21 prices. Missing 9 calendar days, including 9 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2019-10 averaged 23 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2019-11 averaged 21 prices. Missing 9 calendar days, including 9 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2019-12 averaged 21 prices. Missing 10 calendar days, including 9 weekends and 1 weekdays (0 absent rows). Missing weekdays 25.
+- Brent 2020-01 averaged 22 prices. Missing 9 calendar days, including 8 weekends and 1 weekdays (0 absent rows). Missing weekdays 01.
+- Brent 2020-02 averaged 20 prices. Missing 9 calendar days, including 9 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2020-03 averaged 22 prices. Missing 9 calendar days, including 9 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2020-04 averaged 20 prices. Missing 10 calendar days, including 8 weekends and 2 weekdays (0 absent rows). Missing weekdays 10, 13.
+- Brent 2020-05 averaged 19 prices. Missing 12 calendar days, including 10 weekends and 2 weekdays (0 absent rows). Missing weekdays 08, 25.
+- Brent 2020-06 averaged 22 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2020-07 averaged 23 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2020-08 averaged 20 prices. Missing 11 calendar days, including 10 weekends and 1 weekdays (0 absent rows). Missing weekdays 31.
+- Brent 2020-09 averaged 22 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2020-10 averaged 22 prices. Missing 9 calendar days, including 9 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2020-11 averaged 21 prices. Missing 9 calendar days, including 9 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2020-12 averaged 22 prices. Missing 9 calendar days, including 8 weekends and 1 weekdays (0 absent rows). Missing weekdays 25.
+- Brent 2021-01 averaged 20 prices. Missing 11 calendar days, including 10 weekends and 1 weekdays (0 absent rows). Missing weekdays 01.
+- Brent 2021-02 averaged 20 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2021-03 averaged 23 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2021-04 averaged 20 prices. Missing 10 calendar days, including 8 weekends and 2 weekdays (0 absent rows). Missing weekdays 02, 05.
+- Brent 2021-05 averaged 19 prices. Missing 12 calendar days, including 10 weekends and 2 weekdays (0 absent rows). Missing weekdays 03, 31.
+- Brent 2021-06 averaged 22 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2021-07 averaged 22 prices. Missing 9 calendar days, including 9 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2021-08 averaged 21 prices. Missing 10 calendar days, including 9 weekends and 1 weekdays (0 absent rows). Missing weekdays 30.
+- Brent 2021-09 averaged 22 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2021-10 averaged 21 prices. Missing 10 calendar days, including 10 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2021-11 averaged 22 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2021-12 averaged 21 prices. Missing 10 calendar days, including 8 weekends and 2 weekdays (0 absent rows). Missing weekdays 27, 28.
+- Brent 2022-01 averaged 21 prices. Missing 10 calendar days, including 10 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2022-02 averaged 20 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2022-03 averaged 23 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2022-04 averaged 19 prices. Missing 11 calendar days, including 9 weekends and 2 weekdays (0 absent rows). Missing weekdays 15, 18.
+- Brent 2022-05 averaged 21 prices. Missing 10 calendar days, including 9 weekends and 1 weekdays (0 absent rows). Missing weekdays 02.
+- Brent 2022-06 averaged 21 prices. Missing 9 calendar days, including 8 weekends and 1 weekdays (0 absent rows). Missing weekdays 02.
+- Brent 2022-07 averaged 21 prices. Missing 10 calendar days, including 10 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2022-08 averaged 22 prices. Missing 9 calendar days, including 8 weekends and 1 weekdays (0 absent rows). Missing weekdays 29.
+- Brent 2022-09 averaged 21 prices. Missing 9 calendar days, including 8 weekends and 1 weekdays (0 absent rows). Missing weekdays 19.
+- Brent 2022-10 averaged 21 prices. Missing 10 calendar days, including 10 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2022-11 averaged 22 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2022-12 averaged 20 prices. Missing 11 calendar days, including 9 weekends and 2 weekdays (0 absent rows). Missing weekdays 26, 27.
+- Brent 2023-01 averaged 21 prices. Missing 10 calendar days, including 9 weekends and 1 weekdays (0 absent rows). Missing weekdays 02.
+- Brent 2023-02 averaged 20 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2023-03 averaged 23 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2023-04 averaged 18 prices. Missing 12 calendar days, including 10 weekends and 2 weekdays (0 absent rows). Missing weekdays 07, 10.
+- Brent 2023-05 averaged 20 prices. Missing 11 calendar days, including 8 weekends and 3 weekdays (0 absent rows). Missing weekdays 01, 08, 29.
+- Brent 2023-06 averaged 22 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2023-07 averaged 21 prices. Missing 10 calendar days, including 10 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2023-08 averaged 22 prices. Missing 9 calendar days, including 8 weekends and 1 weekdays (0 absent rows). Missing weekdays 28.
+- Brent 2023-09 averaged 21 prices. Missing 9 calendar days, including 9 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2023-10 averaged 22 prices. Missing 9 calendar days, including 9 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2023-11 averaged 22 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2023-12 averaged 19 prices. Missing 12 calendar days, including 10 weekends and 2 weekdays (0 absent rows). Missing weekdays 25, 26.
+- Brent 2024-01 averaged 22 prices. Missing 9 calendar days, including 8 weekends and 1 weekdays (0 absent rows). Missing weekdays 01.
+- Brent 2024-02 averaged 21 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2024-03 averaged 20 prices. Missing 11 calendar days, including 10 weekends and 1 weekdays (0 absent rows). Missing weekdays 29.
+- Brent 2024-04 averaged 21 prices. Missing 9 calendar days, including 8 weekends and 1 weekdays (0 absent rows). Missing weekdays 01.
+- Brent 2024-05 averaged 21 prices. Missing 10 calendar days, including 8 weekends and 2 weekdays (0 absent rows). Missing weekdays 06, 27.
+- Brent 2024-06 averaged 20 prices. Missing 10 calendar days, including 10 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2024-07 averaged 23 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2024-08 averaged 21 prices. Missing 10 calendar days, including 9 weekends and 1 weekdays (0 absent rows). Missing weekdays 26.
+- Brent 2024-09 averaged 21 prices. Missing 9 calendar days, including 9 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2024-10 averaged 23 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2024-11 averaged 21 prices. Missing 9 calendar days, including 9 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2024-12 averaged 20 prices. Missing 11 calendar days, including 9 weekends and 2 weekdays (0 absent rows). Missing weekdays 25, 26.
+- Brent 2025-01 averaged 22 prices. Missing 9 calendar days, including 8 weekends and 1 weekdays (0 absent rows). Missing weekdays 01.
+- Brent 2025-02 averaged 20 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2025-03 averaged 21 prices. Missing 10 calendar days, including 10 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2025-04 averaged 20 prices. Missing 10 calendar days, including 8 weekends and 2 weekdays (0 absent rows). Missing weekdays 18, 21.
+- Brent 2025-05 averaged 20 prices. Missing 11 calendar days, including 9 weekends and 2 weekdays (0 absent rows). Missing weekdays 05, 26.
+- Brent 2025-06 averaged 21 prices. Missing 9 calendar days, including 9 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2025-07 averaged 23 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2025-08 averaged 20 prices. Missing 11 calendar days, including 10 weekends and 1 weekdays (0 absent rows). Missing weekdays 25.
+- Brent 2025-09 averaged 22 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2025-10 averaged 23 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2025-11 averaged 20 prices. Missing 10 calendar days, including 10 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2025-12 averaged 21 prices. Missing 10 calendar days, including 8 weekends and 2 weekdays (0 absent rows). Missing weekdays 25, 26.
+- Brent 2026-01 averaged 21 prices. Missing 10 calendar days, including 9 weekends and 1 weekdays (0 absent rows). Missing weekdays 01.
+- Brent 2026-02 averaged 20 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2026-03 averaged 22 prices. Missing 9 calendar days, including 9 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2026-04 averaged 20 prices. Missing 10 calendar days, including 8 weekends and 2 weekdays (0 absent rows). Missing weekdays 03, 06.
+- Brent 2026-05 averaged 19 prices. Missing 12 calendar days, including 10 weekends and 2 weekdays (0 absent rows). Missing weekdays 04, 25.
+- Brent 2026-06 averaged 22 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2026-07 averaged 23 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2026-08 averaged 20 prices. Missing 11 calendar days, including 10 weekends and 1 weekdays (0 absent rows). Missing weekdays 31.
+- Brent 2026-09 averaged 22 prices. Missing 8 calendar days, including 8 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2026-10 averaged 22 prices. Missing 9 calendar days, including 9 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Brent 2026-11 averaged 21 prices. Missing 9 calendar days, including 9 weekends and 0 weekdays (0 absent rows). Missing weekdays none.
+- Used 2259 available prices for 107 means and consecutive monthly percentage changes.
+
+### Spending groups
+
+- monthly 2018 selected 156 previous-month observations only. Excluded 0 outside window. Trimmed 12 labels, subtracted 100 from 0 indices and changed 0 values by rounding to one decimal.
+- monthly 2019 selected 156 previous-month observations only. Excluded 0 outside window. Trimmed 12 labels, subtracted 100 from 0 indices and changed 0 values by rounding to one decimal.
+- monthly 2020 selected 156 previous-month observations only. Excluded 0 outside window. Trimmed 12 labels, subtracted 100 from 0 indices and changed 0 values by rounding to one decimal.
+- monthly 2021 selected 156 previous-month observations only. Excluded 0 outside window. Trimmed 12 labels, subtracted 100 from 0 indices and changed 0 values by rounding to one decimal.
+- monthly 2022 selected 156 previous-month observations only. Excluded 0 outside window. Trimmed 12 labels, subtracted 100 from 0 indices and changed 43 values by rounding to one decimal.
+- monthly 2023 selected 156 previous-month observations only. Excluded 0 outside window. Trimmed 12 labels, subtracted 100 from 0 indices and changed 118 values by rounding to one decimal.
+- monthly 2024 selected 156 previous-month observations only. Excluded 0 outside window. Trimmed 12 labels, subtracted 100 from 0 indices and changed 114 values by rounding to one decimal.
+- monthly 2025 selected 156 previous-month observations only. Excluded 0 outside window. Trimmed 12 labels, subtracted 100 from 0 indices and changed 11 values by rounding to one decimal.
+- monthly 2026 selected 154 previous-month observations only. Excluded 14 outside window. Trimmed 11 labels, subtracted 100 from 154 indices and changed 128 values by rounding to one decimal.
+- Excel stored numeric cells despite decimal-comma display. Earlier sheets report changes directly. The final sheet uses indices despite its heading. Ignored other comparison blocks.
+- Added 11 explicit missing rows for the discontinued miscellaneous category. Kept 22 observations for ('Insurance and financial services', 'Personal care, social protection and other goods and services') separate, with no invented earlier observations.
+
+### CPI components
+
+- Reconstructed merged headers and year labels. Kept 8 monthly and annual-change columns for 59 months. Excluded 1 out-of-window month rows and ignored December-base and cumulative blocks.
+- Subtracted 100 from 472 indices and rounded to one decimal (375 stored values changed by rounding). All four year-on-year series remain available from clean_components().
+- Compared 59 rounded overall monthly changes. 0 mismatches [].
+- Used spending groups for headline monthly CPI. Left 48 earlier months blank in the four component-workbook fields because coverage begins 2022-01.
+- First month lacks a prior USD and Brent mean. 2023-08 lacks all four FX rates, so USD changes are unavailable in 2023-08 and 2023-09.
+- Verified 107 unique consecutive months. All 200 missing cells match the documented dates and columns. Missing counts {'cpi_mom_pct': 0, 'cpi_yoy_pct': 48, 'food_mom_pct': 48, 'non_food_mom_pct': 48, 'services_mom_pct': 48, 'usd_kzt': 1, 'eur_kzt': 1, 'rub_kzt': 1, 'cny_kzt': 1, 'usd_kzt_mom_pct': 3, 'brent_usd_bbl': 0, 'brent_mom_pct': 1}.
+- Wrote 107 panel rows and 1413 category rows. Blank CSV fields denote missing values.
